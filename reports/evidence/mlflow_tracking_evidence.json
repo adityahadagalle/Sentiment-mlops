@@ -1,0 +1,11 @@
+[
+  {
+    "run_id":"ee44e446f6324bcab5aa5cde2433fa86",
+    "status":"FINISHED",
+    "params.n_samples":"1020",
+    "params.sentiment_model_version":"v3.0.0",
+    "metrics.throughput_samples_per_sec":574.66,
+    "metrics.avg_ms_per_sample":1.74,
+    "metrics.p95_batch_latency_ms":45.37
+  }
+]

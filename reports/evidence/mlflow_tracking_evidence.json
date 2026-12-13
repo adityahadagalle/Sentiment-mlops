@@ -1,11 +1,20 @@
 [
   {
+    "run_id":"21ba8252cab44e86af091ce06911c6fe",
+    "status":"FINISHED",
+    "params.n_samples":"1020",
+    "params.sentiment_model_version":"v3.0.0",
+    "metrics.throughput_samples_per_sec":714.54,
+    "metrics.avg_ms_per_sample_end_to_end":1.4,
+    "metrics.p95_batch_latency_ms":45.876
+  },
+  {
     "run_id":"ee44e446f6324bcab5aa5cde2433fa86",
     "status":"FINISHED",
     "params.n_samples":"1020",
     "params.sentiment_model_version":"v3.0.0",
     "metrics.throughput_samples_per_sec":574.66,
-    "metrics.avg_ms_per_sample":1.74,
+    "metrics.avg_ms_per_sample_end_to_end":null,
     "metrics.p95_batch_latency_ms":45.37
   }
 ]

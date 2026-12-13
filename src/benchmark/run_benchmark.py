@@ -66,14 +66,20 @@ def run_benchmark(n_samples: int = 1020, batch_size: int = 32) -> Dict[str, Any]
     texts = [r["text"] for r in rows]
 
     batch_latencies_ms: List[float] = []
+    per_sample_amortized_ms: List[float] = []
     predictions: List[Dict[str, Any]] = []
+
+    # Warmup pass (excluded from steady-state batch percentiles)
+    _ = manager.sentiment.predict(texts[: min(batch_size, len(texts))])
 
     t_start = time.perf_counter()
     for i in range(0, len(texts), batch_size):
         batch = texts[i : i + batch_size]
         t0 = time.perf_counter()
         preds = manager.sentiment.predict(batch)
-        batch_latencies_ms.append((time.perf_counter() - t0) * 1000.0)
+        batch_ms = (time.perf_counter() - t0) * 1000.0
+        batch_latencies_ms.append(batch_ms)
+        per_sample_amortized_ms.append(batch_ms / max(len(batch), 1))
         predictions.extend(preds)
     total_sec = time.perf_counter() - t_start
 
@@ -84,6 +90,7 @@ def run_benchmark(n_samples: int = 1020, batch_size: int = 32) -> Dict[str, Any]
     topic_out = manager.topic.discover_topics(texts[:30]) if manager.topic.is_ready else {"status": "unavailable"}
 
     lats = np.array(batch_latencies_ms, dtype=np.float64)
+    sample_lats = np.array(per_sample_amortized_ms, dtype=np.float64)
     confs = [p["confidence"] for p in predictions]
     dist = dict(Counter(p["sentiment"] for p in predictions))
     uncertain_count = sum(1 for p in predictions if p["is_uncertain"])
@@ -98,7 +105,10 @@ def run_benchmark(n_samples: int = 1020, batch_size: int = 32) -> Dict[str, Any]
         "device": str(manager.sentiment.device),
         "total_elapsed_sec": round(total_sec, 3),
         "throughput_samples_per_sec": round(len(predictions) / max(total_sec, 1e-6), 2),
-        "avg_ms_per_sample": round((total_sec * 1000.0) / max(len(predictions), 1), 3),
+        "avg_ms_per_sample_end_to_end": round((total_sec * 1000.0) / max(len(predictions), 1), 3),
+        "p50_ms_per_sample_amortized": round(float(np.percentile(sample_lats, 50)), 3),
+        "p95_ms_per_sample_amortized": round(float(np.percentile(sample_lats, 95)), 3),
+        "mean_batch_latency_ms": round(float(np.mean(lats)), 3),
         "p50_batch_latency_ms": round(float(np.percentile(lats, 50)), 3),
         "p95_batch_latency_ms": round(float(np.percentile(lats, 95)), 3),
         "mean_confidence": round(float(np.mean(confs)), 4),
@@ -130,7 +140,10 @@ def run_benchmark(n_samples: int = 1020, batch_size: int = 32) -> Dict[str, Any]
         metrics={
             "total_elapsed_sec": results["total_elapsed_sec"],
             "throughput_samples_per_sec": results["throughput_samples_per_sec"],
-            "avg_ms_per_sample": results["avg_ms_per_sample"],
+            "avg_ms_per_sample_end_to_end": results["avg_ms_per_sample_end_to_end"],
+            "p50_ms_per_sample_amortized": results["p50_ms_per_sample_amortized"],
+            "p95_ms_per_sample_amortized": results["p95_ms_per_sample_amortized"],
+            "mean_batch_latency_ms": results["mean_batch_latency_ms"],
             "p50_batch_latency_ms": results["p50_batch_latency_ms"],
             "p95_batch_latency_ms": results["p95_batch_latency_ms"],
             "mean_confidence": results["mean_confidence"],
@@ -147,13 +160,13 @@ def run_benchmark(n_samples: int = 1020, batch_size: int = 32) -> Dict[str, Any]
         "",
         "> **Dataset Notice:** Generated from fixed synthetic review templates (`SYNTHETIC_BENCHMARK_ONLY`). Clearly distinguished from real-world customer data and never used for model training.",
         "",
-        f"- **Total Samples:** {results['total_samples']}",
+        f"- **Total Samples:** {results['total_samples']} (`batch_size={batch_size}`)",
         f"- **Primary Sentiment Model:** `{results['sentiment_model_name']}` (`{results['sentiment_model_version']}`)",
         f"- **Runtime Device:** `{results['device']}`",
         f"- **MLflow Run ID:** `{mlflow_run_id}`",
-        f"- **Throughput:** `{results['throughput_samples_per_sec']} samples/sec`",
-        f"- **Avg Latency / Sample:** `{results['avg_ms_per_sample']} ms`",
-        f"- **Batch P50 / P95 Latency:** `{results['p50_batch_latency_ms']} ms` / `{results['p95_batch_latency_ms']} ms`",
+        f"- **End-to-End Throughput:** `{results['throughput_samples_per_sec']} samples/sec` (`{results['total_elapsed_sec']} s` total)",
+        f"- **Per-Sample Latency:** End-to-End Avg `{results['avg_ms_per_sample_end_to_end']} ms` | Amortized P50 `{results['p50_ms_per_sample_amortized']} ms` | Amortized P95 `{results['p95_ms_per_sample_amortized']} ms`",
+        f"- **Per-Batch Latency (N={batch_size}):** Mean `{results['mean_batch_latency_ms']} ms` | P50 `{results['p50_batch_latency_ms']} ms` | P95 `{results['p95_batch_latency_ms']} ms`",
         f"- **Mean Confidence:** `{results['mean_confidence']}` (Uncertain rate: `{results['uncertain_rate']}`)",
         f"- **Predicted Distribution:** `{results['predicted_distribution']}`",
         "",

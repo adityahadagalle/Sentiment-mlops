@@ -14,8 +14,8 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  BACKEND_IMAGE: ${{ github.repository }}/backend
-  FRONTEND_IMAGE: ${{ github.repository }}/frontend
+  BACKEND_IMAGE: adityahadagalle/sentiment-mlops/backend
+  FRONTEND_IMAGE: adityahadagalle/sentiment-mlops/frontend
 
 jobs:
   publish-ghcr:

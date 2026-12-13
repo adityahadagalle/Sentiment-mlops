@@ -141,6 +141,10 @@ class ABSAEngine(BaseEngine):
 
         if ate_dir.exists() and alsc_dir.exists():
             try:
+                meta_path = alsc_dir.parent / "absa_metadata.json"
+                if meta_path.exists():
+                    with open(meta_path, "r", encoding="utf-8") as f:
+                        self.model_version = str(json.load(f).get("version", self.model_version))
                 self.ate_tok = AutoTokenizer.from_pretrained(ate_dir)
                 self.ate_model = AutoModelForTokenClassification.from_pretrained(ate_dir).to(device)
                 self.ate_model.eval()
@@ -233,6 +237,10 @@ class EmotionEngine(BaseEngine):
 
         if model_dir.exists():
             try:
+                meta_path = model_dir / "emotion_metadata.json"
+                if meta_path.exists():
+                    with open(meta_path, "r", encoding="utf-8") as f:
+                        self.model_version = str(json.load(f).get("version", self.model_version))
                 self.tokenizer = AutoTokenizer.from_pretrained(model_dir)
                 self.model = AutoModelForSequenceClassification.from_pretrained(model_dir).to(device)
                 self.model.eval()
@@ -278,6 +286,10 @@ class TopicEngine(BaseEngine):
 
         if model_dir.exists():
             try:
+                meta_path = model_dir.parent / "topic_metadata.json"
+                if meta_path.exists():
+                    with open(meta_path, "r", encoding="utf-8") as f:
+                        self.model_version = str(json.load(f).get("version", self.model_version))
                 self.tokenizer = AutoTokenizer.from_pretrained(model_dir)
                 self.model = AutoModel.from_pretrained(model_dir).to(self.device)
                 self.model.eval()

@@ -56,7 +56,7 @@ These checkpoints are preserved read-only and mounted/referenced by the new MLOp
 |---|---|---|---|---|---|
 | `sentiment` | `roberta-base-amazon-sst5-v3` | `v3.0.0` | `RobertaForSequenceClassification` | `cuda:0` | `active` (DistilBERT `v2.0.0` fallback) |
 | `absa` | `DeBERTa-v3-ABSA-Modular` | `v1.0.0` | `DebertaV2ForTokenClassification` + `DebertaV2ForSequenceClassification` | `cuda:0` | `active` |
-| `emotion` | `RoBERTa-GoEmotions-MultiLabel` | `v1.0.0` | `RobertaForSequenceClassification` (28 labels) | `cuda:0` | `active` |
+| `emotion` | `RoBERTa-GoEmotions-MultiLabel` | `v2.1.0-val-calibrated` | `RobertaForSequenceClassification` (28 labels) | `cuda:0` | `active` |
 | `topic` | `all-MiniLM-L6-v2-HDBSCAN` | `v1.0.0` | `BertModel` + `HDBSCAN` | `cpu` | `active` |
 
 *Table 1: Registered Pretrained Inference Engines in `artifacts/model_manifest.json`.*
@@ -176,16 +176,17 @@ Endpoints exposed on `:8000`: `GET /health`, `GET /ready`, `GET /metrics`, `POST
 
 ## 17. Performance Benchmark Results
 
-| Metric | Observed Value |
-|---|---|
-| Dataset | `data/benchmark_synthetic_1000.jsonl` (`1,020` synthetic samples) |
-| MLflow Run ID | `ee44e446f6324bcab5aa5cde2433fa86` |
-| Device / Batch Size | `cuda:0` / `32` |
-| Total Elapsed Time | `1.775 s` |
-| Throughput | `574.66 samples/sec` |
-| Avg Latency / Sample | `1.74 ms` |
-| Batch P50 / P95 Latency | `40.657 ms` / `45.37 ms` |
-| Mean Confidence / Uncertain Rate | `0.8723` / `0.002` |
+| Metric | Observed Value | Measurement Scope |
+|---|---|---|
+| Dataset | `data/benchmark_synthetic_1000.jsonl` (`1,020` synthetic samples) | Fixed synthetic benchmark |
+| MLflow Run ID | `21ba8252cab44e86af091ce06911c6fe` | `sqlite:///artifacts/mlflow.db` |
+| Device / Batch Size | `cuda:0` / `32` | Post-warmup steady state |
+| Total Elapsed Time | `1.427 s` | End-to-end (`1,020` samples) |
+| Throughput | `714.54 samples/sec` | End-to-end (`1,020 / 1.427 s`) |
+| Avg Latency / Sample | `1.400 ms` | End-to-end (`1,427 ms / 1,020`) |
+| Per-Sample Amortized P50 / P95 | `1.355 ms` / `1.434 ms` | Per-batch amortized (`batch_ms / 32`) |
+| Per-Batch Mean / P50 / P95 | `44.599 ms` / `43.239 ms` / `45.876 ms` | Per-batch (`N=32` samples/batch) |
+| Mean Confidence / Uncertain Rate | `0.8723` / `0.002` | Calibrated (`T = 1.3242`) |
 
 *Table 4: Actual 1,020-Sample Synthetic Inference Benchmark Results (`reports/benchmark_results.json`).*
 

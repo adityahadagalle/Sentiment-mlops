@@ -88,7 +88,7 @@ Validate `MODEL_BASE_DIR` before starting Docker Compose:
 # Pre-flight model checkpoint check (exits non-zero with clear error if weights are missing)
 python scripts/validate_models.py
 
-# Build and start Backend (:8000), MLOps UI (:8080), Prometheus (:9090), Grafana (:3000)
+# Build and start Backend (:8000), MLOps UI (:8080), Prometheus (:9090), Grafana (:3001)
 docker compose up --build -d
 docker compose ps
 ```

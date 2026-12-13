@@ -1,19 +1,36 @@
 # SentimentAI MLOps Deployment Guide
 
-## 1. Local Python Deployment
+## 1. Obtaining & Validating Pretrained Models (Windows)
 
-```bash
-# Activate virtual environment
+Model weights are never committed to Git. Before running locally or via Docker on a new machine:
+
+1. Obtain the four pretrained checkpoints from the source repository (`college_mini_project/models/`) or your team's artifact store:
+   - `sentiment_roberta_v3_amazon_sst/` (and optional fallback `sentiment_distilbert_v2_amazon_sst/`)
+   - `absa/ate/` and `absa/alsc/`
+   - `emotion/`
+   - `topics/embedding_model/`
+2. Copy them into `./models/` using the setup script, or set `MODEL_BASE_DIR` in `.env`:
+   ```powershell
+   Copy-Item .env.example .env
+   .\scripts\setup_models.ps1 -SourceDir "C:\path\to\college_mini_project\models"
+   ```
+3. Validate `MODEL_BASE_DIR` before starting Docker:
+   ```powershell
+   python scripts/validate_models.py
+   ```
+
+## 2. Local Python Deployment
+
+```powershell
 .venv\Scripts\activate
-
-# Run FastAPI inference service
 uvicorn src.api.main:app --host 0.0.0.0 --port 8000
 ```
 
-## 2. Docker & Docker Compose Deployment
+## 3. Docker & Docker Compose Deployment
 
 ### Build and Run with Docker Compose
-```bash
+```powershell
+python scripts/validate_models.py
 docker compose up --build -d
 docker compose ps
 ```

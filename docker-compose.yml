@@ -14,7 +14,7 @@ services:
       - ARTIFACTS_DIR=/app/artifacts
       - INFERENCE_LOG_PATH=/app/logs/inference_events.jsonl
     volumes:
-      - ../sentiment-intelligence-platform-main/models:/app/models:ro
+      - ${MODEL_BASE_DIR:-./models}:/app/models:ro
       - ./artifacts:/app/artifacts
       - ./logs:/app/logs
     networks:

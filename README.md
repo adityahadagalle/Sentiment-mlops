@@ -54,15 +54,25 @@ flowchart LR
 
 ---
 
-## 5. Local Setup
+## 5. Local & Model Setup (Reproducible on Any Machine)
 
-```bash
+Model weights are **excluded from Git** via `.gitignore`. Place the four pretrained checkpoints under `./models/` (or set `MODEL_BASE_DIR` in `.env`):
+
+### Windows Setup (PowerShell)
+```powershell
 git clone https://github.com/adityahadagalle/Sentiment-mlops.git
 cd Sentiment-mlops
-cp .env.example .env
+Copy-Item .env.example .env
 
+# Option A: Copy checkpoints from an existing local college_mini_project folder into ./models/
+.\scripts\setup_models.ps1 -SourceDir "..\sentiment-intelligence-platform-main\models"
+
+# Option B: Or point MODEL_BASE_DIR in .env to an existing models folder, then validate:
+python scripts/validate_models.py
+
+# Create Python 3.11 environment and install dependencies
 uv venv .venv --python 3.11
-.venv\Scripts\activate          # Linux/macOS: source .venv/bin/activate
+.venv\Scripts\activate
 uv pip install --index-strategy unsafe-best-match -r requirements-dev.txt
 
 # Start FastAPI backend
@@ -73,13 +83,17 @@ uvicorn src.api.main:app --host 0.0.0.0 --port 8000
 
 ## 6. Docker Setup
 
-```bash
+Validate `MODEL_BASE_DIR` before starting Docker Compose:
+```powershell
+# Pre-flight model checkpoint check (exits non-zero with clear error if weights are missing)
+python scripts/validate_models.py
+
 # Build and start Backend (:8000), MLOps UI (:8080), Prometheus (:9090), Grafana (:3000)
 docker compose up --build -d
 docker compose ps
 ```
 
-Model weights are mounted read-only (`/app/models`) rather than baked into the image.
+Model weights are bind-mounted read-only from `${MODEL_BASE_DIR:-./models}` into `/app/models` inside the container rather than baked into the image.
 
 ---
 

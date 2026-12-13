@@ -1,0 +1,57 @@
+{
+  "dataset_type": "SYNTHETIC_BENCHMARK_ONLY (not real-world customer data, never used for training)",
+  "dataset_path": "data/benchmark_synthetic_1000.jsonl",
+  "total_samples": 1020,
+  "batch_size": 32,
+  "sentiment_model_version": "v3.0.0",
+  "sentiment_model_name": "roberta-base-amazon-sst5-v3",
+  "device": "cuda:0",
+  "total_elapsed_sec": 1.775,
+  "throughput_samples_per_sec": 574.66,
+  "avg_ms_per_sample": 1.74,
+  "p50_batch_latency_ms": 40.657,
+  "p95_batch_latency_ms": 45.37,
+  "mean_confidence": 0.8723,
+  "uncertain_rate": 0.002,
+  "predicted_distribution": {
+    "POSITIVE": 510,
+    "NEGATIVE": 340,
+    "NEUTRAL": 170
+  },
+  "other_engines_smoke": {
+    "absa": {
+      "aspects": [
+        {
+          "aspect": "battery life",
+          "sentiment": "POSITIVE",
+          "confidence": 0.977
+        },
+        {
+          "aspect": "screen",
+          "sentiment": "NEGATIVE",
+          "confidence": 0.9852
+        }
+      ],
+      "aspect_count": 2
+    },
+    "emotion": {
+      "top_emotions": [
+        {
+          "emotion": "admiration",
+          "score": 0.9526
+        },
+        {
+          "emotion": "approval",
+          "score": 0.1009
+        },
+        {
+          "emotion": "neutral",
+          "score": 0.0289
+        }
+      ],
+      "primary_emotion": "admiration"
+    },
+    "topic_count": 4
+  },
+  "mlflow_run_id": "ee44e446f6324bcab5aa5cde2433fa86"
+}

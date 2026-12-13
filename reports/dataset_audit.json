@@ -1,0 +1,187 @@
+{
+  "dataset_version": "v2.0.0",
+  "seed": 42,
+  "acquisition_mode": "preserved_approved_v2_splits",
+  "acquisition_stats": {
+    "source": "..\\sentiment-intelligence-platform-main\\data\\processed_sentiment_v2"
+  },
+  "leakage": {
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0
+  },
+  "schema_validation": {
+    "train": {
+      "passed": true,
+      "record_count": 19698,
+      "missing_fields_count": 0,
+      "invalid_label_count": 0,
+      "empty_text_count": 0,
+      "mismatched_split_count": 0
+    },
+    "val": {
+      "passed": true,
+      "record_count": 2121,
+      "missing_fields_count": 0,
+      "invalid_label_count": 0,
+      "empty_text_count": 0,
+      "mismatched_split_count": 0
+    },
+    "test": {
+      "passed": true,
+      "record_count": 3232,
+      "missing_fields_count": 0,
+      "invalid_label_count": 0,
+      "empty_text_count": 0,
+      "mismatched_split_count": 0
+    },
+    "test_amazon": {
+      "passed": true,
+      "record_count": 1022,
+      "missing_fields_count": 0,
+      "invalid_label_count": 0,
+      "empty_text_count": 0,
+      "mismatched_split_count": 0
+    },
+    "test_sst": {
+      "passed": true,
+      "record_count": 2210,
+      "missing_fields_count": 0,
+      "invalid_label_count": 0,
+      "empty_text_count": 0,
+      "mismatched_split_count": 0
+    }
+  },
+  "splits": {
+    "train": {
+      "count": 19698,
+      "class_distribution": {
+        "POSITIVE": 7073,
+        "NEGATIVE": 6780,
+        "NEUTRAL": 5845
+      },
+      "source_distribution": {
+        "sst5": 8529,
+        "amazon_2023_Digital_Music": 3288,
+        "amazon_2023_All_Beauty": 3372,
+        "amazon_2023_Software": 3201,
+        "amazon_2023_Appliances": 1308
+      },
+      "char_length": {
+        "min": 4,
+        "mean": 243.73,
+        "p95": 869,
+        "max": 9722
+      },
+      "word_length": {
+        "min": 1,
+        "mean": 45.2,
+        "p95": 159,
+        "max": 1631
+      }
+    },
+    "val": {
+      "count": 2121,
+      "class_distribution": {
+        "NEUTRAL": 568,
+        "NEGATIVE": 769,
+        "POSITIVE": 784
+      },
+      "source_distribution": {
+        "sst5": 1100,
+        "amazon_2023_Software": 268,
+        "amazon_2023_All_Beauty": 288,
+        "amazon_2023_Digital_Music": 329,
+        "amazon_2023_Appliances": 136
+      },
+      "char_length": {
+        "min": 5,
+        "mean": 229.59,
+        "p95": 830,
+        "max": 13117
+      },
+      "word_length": {
+        "min": 1,
+        "mean": 42.3,
+        "p95": 151,
+        "max": 2165
+      }
+    },
+    "test": {
+      "count": 3232,
+      "class_distribution": {
+        "NEGATIVE": 1253,
+        "NEUTRAL": 730,
+        "POSITIVE": 1249
+      },
+      "source_distribution": {
+        "sst5": 2210,
+        "amazon_2023_All_Beauty": 304,
+        "amazon_2023_Software": 295,
+        "amazon_2023_Digital_Music": 299,
+        "amazon_2023_Appliances": 124
+      },
+      "char_length": {
+        "min": 5,
+        "mean": 181.6,
+        "p95": 549,
+        "max": 6926
+      },
+      "word_length": {
+        "min": 1,
+        "mean": 33.68,
+        "p95": 101,
+        "max": 1212
+      }
+    },
+    "test_amazon": {
+      "count": 1022,
+      "class_distribution": {
+        "NEGATIVE": 341,
+        "POSITIVE": 340,
+        "NEUTRAL": 341
+      },
+      "source_distribution": {
+        "amazon_2023_All_Beauty": 304,
+        "amazon_2023_Software": 295,
+        "amazon_2023_Digital_Music": 299,
+        "amazon_2023_Appliances": 124
+      },
+      "char_length": {
+        "min": 7,
+        "mean": 352.17,
+        "p95": 1253,
+        "max": 6926
+      },
+      "word_length": {
+        "min": 1,
+        "mean": 65.01,
+        "p95": 232,
+        "max": 1212
+      }
+    },
+    "test_sst": {
+      "count": 2210,
+      "class_distribution": {
+        "NEGATIVE": 912,
+        "NEUTRAL": 389,
+        "POSITIVE": 909
+      },
+      "source_distribution": {
+        "sst5": 2210
+      },
+      "char_length": {
+        "min": 5,
+        "mean": 102.72,
+        "p95": 192,
+        "max": 256
+      },
+      "word_length": {
+        "min": 2,
+        "mean": 19.19,
+        "p95": 35,
+        "max": 56
+      }
+    }
+  }
+}

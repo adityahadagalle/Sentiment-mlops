@@ -1,0 +1,31 @@
+groups:
+  - name: sentimentai_operational_alerts
+    rules:
+      - alert: ElevatedInferenceErrorRate
+        expr: |
+          sum(rate(sentiment_errors_total[5m])) / clamp_min(sum(rate(sentiment_requests_total[5m])), 1) > 0.05
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Elevated inference error rate (> 5%)"
+          description: "Error rate on SentimentAI MLOps API exceeded 5% over the last 5 minutes."
+
+      - alert: HighInferenceLatencyP95
+        expr: |
+          histogram_quantile(0.95, sum(rate(sentiment_prediction_latency_seconds_bucket[5m])) by (le)) > 1.0
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "High P95 inference latency (> 1.0s)"
+          description: "P95 latency exceeded 1.0 second over the last 5 minutes."
+
+      - alert: PrimarySentimentEngineDown
+        expr: sentiment_engine_available{engine="sentiment"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Primary Sentiment engine unavailable"
+          description: "The primary sentiment inference engine is not loaded."

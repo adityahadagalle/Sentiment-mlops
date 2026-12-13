@@ -1,0 +1,11 @@
+apiVersion: 1
+
+providers:
+  - name: SentimentAI MLOps
+    orgId: 1
+    folder: SentimentAI
+    type: file
+    disableDeletion: false
+    editable: true
+    options:
+      path: /var/lib/grafana/dashboards

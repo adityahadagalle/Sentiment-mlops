@@ -1,0 +1,1020 @@
+{"id": "syn_0000", "text": "The desk lamp works smoothly, build quality is outstanding, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0001", "text": "Absolutely love this headset! Fast shipping and reliable screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0002", "text": "Terrible desk lamp. The durability failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0003", "text": "Complete waste of money; audio clarity is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0004", "text": "The laptop is average. The screen works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0005", "text": "Decent wireless mouse for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0006", "text": "The desk lamp works smoothly, build quality is impressive, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0007", "text": "Absolutely love this headset! Fast shipping and impressive audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0008", "text": "Terrible speaker. The user interface failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0009", "text": "Complete waste of money; audio clarity is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0010", "text": "The headset is average. The screen works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0011", "text": "Decent laptop for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0012", "text": "The speaker works smoothly, build quality is impressive, and installation exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0013", "text": "Absolutely love this speaker! Fast shipping and sturdy battery life.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0014", "text": "Terrible laptop. The audio clarity failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0015", "text": "Complete waste of money; user interface is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0016", "text": "The wireless mouse is average. The screen works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0017", "text": "Decent desk lamp for the price, though the screen could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0018", "text": "The speaker works smoothly, build quality is outstanding, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0019", "text": "Absolutely love this software suite! Fast shipping and crisp audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0020", "text": "Terrible software suite. The installation failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0021", "text": "Complete waste of money; durability is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0022", "text": "The desk lamp is average. The screen works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0023", "text": "Decent headset for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0024", "text": "The desk lamp works smoothly, build quality is impressive, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0025", "text": "Absolutely love this desk lamp! Fast shipping and outstanding installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0026", "text": "Terrible speaker. The battery life failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0027", "text": "Complete waste of money; battery life is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0028", "text": "The desk lamp is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0029", "text": "Decent coffee maker for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0030", "text": "The software suite works smoothly, build quality is reliable, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0031", "text": "Absolutely love this wireless mouse! Fast shipping and impressive installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0032", "text": "Terrible wireless mouse. The audio clarity failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0033", "text": "Complete waste of money; packaging is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0034", "text": "The speaker is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0035", "text": "Decent desk lamp for the price, though the screen could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0036", "text": "The laptop works smoothly, build quality is sturdy, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0037", "text": "Absolutely love this coffee maker! Fast shipping and crisp packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0038", "text": "Terrible speaker. The battery life failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0039", "text": "Complete waste of money; installation is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0040", "text": "The software suite is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0041", "text": "Decent laptop for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0042", "text": "The speaker works smoothly, build quality is impressive, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0043", "text": "Absolutely love this speaker! Fast shipping and crisp durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0044", "text": "Terrible wireless mouse. The screen failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0045", "text": "Complete waste of money; screen is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0046", "text": "The laptop is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0047", "text": "Decent laptop for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0048", "text": "The headset works smoothly, build quality is reliable, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0049", "text": "Absolutely love this laptop! Fast shipping and sturdy battery life.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0050", "text": "Terrible speaker. The packaging failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0051", "text": "Complete waste of money; audio clarity is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0052", "text": "The software suite is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0053", "text": "Decent headset for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0054", "text": "The coffee maker works smoothly, build quality is crisp, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0055", "text": "Absolutely love this wireless mouse! Fast shipping and outstanding audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0056", "text": "Terrible headset. The battery life failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0057", "text": "Complete waste of money; packaging is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0058", "text": "The headset is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0059", "text": "Decent headset for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0060", "text": "The laptop works smoothly, build quality is reliable, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0061", "text": "Absolutely love this desk lamp! Fast shipping and reliable audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0062", "text": "Terrible headset. The durability failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0063", "text": "Complete waste of money; screen is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0064", "text": "The headset is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0065", "text": "Decent software suite for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0066", "text": "The speaker works smoothly, build quality is outstanding, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0067", "text": "Absolutely love this laptop! Fast shipping and crisp audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0068", "text": "Terrible headset. The screen failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0069", "text": "Complete waste of money; screen is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0070", "text": "The software suite is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0071", "text": "Decent coffee maker for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0072", "text": "The laptop works smoothly, build quality is impressive, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0073", "text": "Absolutely love this laptop! Fast shipping and reliable user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0074", "text": "Terrible coffee maker. The audio clarity failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0075", "text": "Complete waste of money; audio clarity is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0076", "text": "The coffee maker is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0077", "text": "Decent speaker for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0078", "text": "The coffee maker works smoothly, build quality is impressive, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0079", "text": "Absolutely love this headset! Fast shipping and crisp screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0080", "text": "Terrible laptop. The packaging failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0081", "text": "Complete waste of money; installation is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0082", "text": "The wireless mouse is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0083", "text": "Decent headset for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0084", "text": "The speaker works smoothly, build quality is outstanding, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0085", "text": "Absolutely love this laptop! Fast shipping and reliable durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0086", "text": "Terrible laptop. The packaging failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0087", "text": "Complete waste of money; battery life is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0088", "text": "The coffee maker is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0089", "text": "Decent wireless mouse for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0090", "text": "The desk lamp works smoothly, build quality is crisp, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0091", "text": "Absolutely love this software suite! Fast shipping and reliable audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0092", "text": "Terrible coffee maker. The installation failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0093", "text": "Complete waste of money; packaging is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0094", "text": "The laptop is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0095", "text": "Decent software suite for the price, though the screen could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0096", "text": "The headset works smoothly, build quality is crisp, and installation exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0097", "text": "Absolutely love this coffee maker! Fast shipping and impressive user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0098", "text": "Terrible wireless mouse. The user interface failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0099", "text": "Complete waste of money; user interface is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0100", "text": "The desk lamp is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0101", "text": "Decent laptop for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0102", "text": "The software suite works smoothly, build quality is impressive, and installation exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0103", "text": "Absolutely love this desk lamp! Fast shipping and reliable installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0104", "text": "Terrible wireless mouse. The audio clarity failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0105", "text": "Complete waste of money; durability is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0106", "text": "The laptop is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0107", "text": "Decent desk lamp for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0108", "text": "The wireless mouse works smoothly, build quality is sturdy, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0109", "text": "Absolutely love this laptop! Fast shipping and outstanding battery life.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0110", "text": "Terrible wireless mouse. The battery life failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0111", "text": "Complete waste of money; screen is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0112", "text": "The laptop is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0113", "text": "Decent software suite for the price, though the screen could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0114", "text": "The software suite works smoothly, build quality is impressive, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0115", "text": "Absolutely love this wireless mouse! Fast shipping and reliable durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0116", "text": "Terrible speaker. The screen failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0117", "text": "Complete waste of money; screen is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0118", "text": "The speaker is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0119", "text": "Decent headset for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0120", "text": "The speaker works smoothly, build quality is sturdy, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0121", "text": "Absolutely love this headset! Fast shipping and sturdy user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0122", "text": "Terrible software suite. The user interface failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0123", "text": "Complete waste of money; durability is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0124", "text": "The software suite is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0125", "text": "Decent software suite for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0126", "text": "The desk lamp works smoothly, build quality is impressive, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0127", "text": "Absolutely love this laptop! Fast shipping and crisp battery life.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0128", "text": "Terrible wireless mouse. The installation failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0129", "text": "Complete waste of money; audio clarity is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0130", "text": "The coffee maker is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0131", "text": "Decent coffee maker for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0132", "text": "The laptop works smoothly, build quality is sturdy, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0133", "text": "Absolutely love this wireless mouse! Fast shipping and impressive user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0134", "text": "Terrible software suite. The audio clarity failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0135", "text": "Complete waste of money; installation is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0136", "text": "The wireless mouse is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0137", "text": "Decent coffee maker for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0138", "text": "The headset works smoothly, build quality is sturdy, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0139", "text": "Absolutely love this desk lamp! Fast shipping and reliable durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0140", "text": "Terrible wireless mouse. The installation failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0141", "text": "Complete waste of money; battery life is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0142", "text": "The headset is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0143", "text": "Decent desk lamp for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0144", "text": "The coffee maker works smoothly, build quality is reliable, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0145", "text": "Absolutely love this coffee maker! Fast shipping and reliable user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0146", "text": "Terrible software suite. The packaging failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0147", "text": "Complete waste of money; user interface is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0148", "text": "The headset is average. The user interface works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0149", "text": "Decent laptop for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0150", "text": "The wireless mouse works smoothly, build quality is outstanding, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0151", "text": "Absolutely love this coffee maker! Fast shipping and impressive durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0152", "text": "Terrible desk lamp. The durability failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0153", "text": "Complete waste of money; screen is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0154", "text": "The speaker is average. The user interface works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0155", "text": "Decent headset for the price, though the screen could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0156", "text": "The laptop works smoothly, build quality is reliable, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0157", "text": "Absolutely love this coffee maker! Fast shipping and sturdy screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0158", "text": "Terrible wireless mouse. The packaging failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0159", "text": "Complete waste of money; user interface is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0160", "text": "The speaker is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0161", "text": "Decent desk lamp for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0162", "text": "The software suite works smoothly, build quality is reliable, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0163", "text": "Absolutely love this speaker! Fast shipping and impressive user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0164", "text": "Terrible desk lamp. The screen failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0165", "text": "Complete waste of money; durability is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0166", "text": "The software suite is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0167", "text": "Decent laptop for the price, though the screen could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0168", "text": "The coffee maker works smoothly, build quality is reliable, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0169", "text": "Absolutely love this laptop! Fast shipping and sturdy audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0170", "text": "Terrible wireless mouse. The audio clarity failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0171", "text": "Complete waste of money; user interface is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0172", "text": "The speaker is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0173", "text": "Decent coffee maker for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0174", "text": "The software suite works smoothly, build quality is sturdy, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0175", "text": "Absolutely love this wireless mouse! Fast shipping and impressive durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0176", "text": "Terrible headset. The audio clarity failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0177", "text": "Complete waste of money; audio clarity is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0178", "text": "The software suite is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0179", "text": "Decent speaker for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0180", "text": "The wireless mouse works smoothly, build quality is sturdy, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0181", "text": "Absolutely love this wireless mouse! Fast shipping and outstanding durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0182", "text": "Terrible desk lamp. The audio clarity failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0183", "text": "Complete waste of money; battery life is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0184", "text": "The software suite is average. The screen works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0185", "text": "Decent software suite for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0186", "text": "The speaker works smoothly, build quality is sturdy, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0187", "text": "Absolutely love this speaker! Fast shipping and sturdy battery life.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0188", "text": "Terrible desk lamp. The packaging failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0189", "text": "Complete waste of money; durability is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0190", "text": "The speaker is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0191", "text": "Decent speaker for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0192", "text": "The headset works smoothly, build quality is sturdy, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0193", "text": "Absolutely love this wireless mouse! Fast shipping and sturdy screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0194", "text": "Terrible speaker. The installation failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0195", "text": "Complete waste of money; durability is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0196", "text": "The software suite is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0197", "text": "Decent software suite for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0198", "text": "The desk lamp works smoothly, build quality is outstanding, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0199", "text": "Absolutely love this desk lamp! Fast shipping and reliable user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0200", "text": "Terrible desk lamp. The user interface failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0201", "text": "Complete waste of money; battery life is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0202", "text": "The software suite is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0203", "text": "Decent laptop for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0204", "text": "The speaker works smoothly, build quality is sturdy, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0205", "text": "Absolutely love this coffee maker! Fast shipping and sturdy installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0206", "text": "Terrible coffee maker. The screen failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0207", "text": "Complete waste of money; user interface is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0208", "text": "The coffee maker is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0209", "text": "Decent software suite for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0210", "text": "The software suite works smoothly, build quality is reliable, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0211", "text": "Absolutely love this wireless mouse! Fast shipping and sturdy packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0212", "text": "Terrible laptop. The audio clarity failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0213", "text": "Complete waste of money; screen is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0214", "text": "The software suite is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0215", "text": "Decent wireless mouse for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0216", "text": "The laptop works smoothly, build quality is sturdy, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0217", "text": "Absolutely love this wireless mouse! Fast shipping and reliable user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0218", "text": "Terrible desk lamp. The durability failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0219", "text": "Complete waste of money; battery life is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0220", "text": "The headset is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0221", "text": "Decent desk lamp for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0222", "text": "The wireless mouse works smoothly, build quality is crisp, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0223", "text": "Absolutely love this desk lamp! Fast shipping and crisp packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0224", "text": "Terrible desk lamp. The audio clarity failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0225", "text": "Complete waste of money; screen is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0226", "text": "The software suite is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0227", "text": "Decent headset for the price, though the screen could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0228", "text": "The desk lamp works smoothly, build quality is impressive, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0229", "text": "Absolutely love this software suite! Fast shipping and reliable battery life.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0230", "text": "Terrible headset. The installation failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0231", "text": "Complete waste of money; durability is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0232", "text": "The software suite is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0233", "text": "Decent software suite for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0234", "text": "The laptop works smoothly, build quality is outstanding, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0235", "text": "Absolutely love this software suite! Fast shipping and sturdy audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0236", "text": "Terrible software suite. The screen failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0237", "text": "Complete waste of money; audio clarity is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0238", "text": "The coffee maker is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0239", "text": "Decent desk lamp for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0240", "text": "The headset works smoothly, build quality is impressive, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0241", "text": "Absolutely love this laptop! Fast shipping and outstanding screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0242", "text": "Terrible speaker. The audio clarity failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0243", "text": "Complete waste of money; packaging is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0244", "text": "The coffee maker is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0245", "text": "Decent speaker for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0246", "text": "The wireless mouse works smoothly, build quality is outstanding, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0247", "text": "Absolutely love this desk lamp! Fast shipping and reliable battery life.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0248", "text": "Terrible software suite. The durability failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0249", "text": "Complete waste of money; screen is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0250", "text": "The headset is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0251", "text": "Decent desk lamp for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0252", "text": "The laptop works smoothly, build quality is crisp, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0253", "text": "Absolutely love this desk lamp! Fast shipping and sturdy user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0254", "text": "Terrible desk lamp. The screen failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0255", "text": "Complete waste of money; user interface is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0256", "text": "The laptop is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0257", "text": "Decent software suite for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0258", "text": "The laptop works smoothly, build quality is crisp, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0259", "text": "Absolutely love this desk lamp! Fast shipping and impressive user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0260", "text": "Terrible coffee maker. The battery life failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0261", "text": "Complete waste of money; audio clarity is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0262", "text": "The wireless mouse is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0263", "text": "Decent wireless mouse for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0264", "text": "The wireless mouse works smoothly, build quality is outstanding, and installation exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0265", "text": "Absolutely love this headset! Fast shipping and impressive durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0266", "text": "Terrible laptop. The user interface failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0267", "text": "Complete waste of money; user interface is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0268", "text": "The wireless mouse is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0269", "text": "Decent headset for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0270", "text": "The laptop works smoothly, build quality is crisp, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0271", "text": "Absolutely love this software suite! Fast shipping and outstanding installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0272", "text": "Terrible software suite. The audio clarity failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0273", "text": "Complete waste of money; audio clarity is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0274", "text": "The coffee maker is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0275", "text": "Decent software suite for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0276", "text": "The speaker works smoothly, build quality is impressive, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0277", "text": "Absolutely love this coffee maker! Fast shipping and reliable battery life.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0278", "text": "Terrible software suite. The packaging failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0279", "text": "Complete waste of money; battery life is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0280", "text": "The wireless mouse is average. The screen works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0281", "text": "Decent desk lamp for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0282", "text": "The desk lamp works smoothly, build quality is reliable, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0283", "text": "Absolutely love this software suite! Fast shipping and outstanding packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0284", "text": "Terrible coffee maker. The battery life failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0285", "text": "Complete waste of money; battery life is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0286", "text": "The desk lamp is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0287", "text": "Decent coffee maker for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0288", "text": "The headset works smoothly, build quality is impressive, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0289", "text": "Absolutely love this coffee maker! Fast shipping and impressive screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0290", "text": "Terrible desk lamp. The screen failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0291", "text": "Complete waste of money; user interface is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0292", "text": "The speaker is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0293", "text": "Decent software suite for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0294", "text": "The wireless mouse works smoothly, build quality is sturdy, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0295", "text": "Absolutely love this coffee maker! Fast shipping and sturdy packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0296", "text": "Terrible software suite. The packaging failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0297", "text": "Complete waste of money; installation is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0298", "text": "The wireless mouse is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0299", "text": "Decent laptop for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0300", "text": "The coffee maker works smoothly, build quality is reliable, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0301", "text": "Absolutely love this laptop! Fast shipping and impressive screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0302", "text": "Terrible software suite. The user interface failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0303", "text": "Complete waste of money; packaging is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0304", "text": "The desk lamp is average. The screen works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0305", "text": "Decent laptop for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0306", "text": "The wireless mouse works smoothly, build quality is sturdy, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0307", "text": "Absolutely love this speaker! Fast shipping and impressive installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0308", "text": "Terrible software suite. The durability failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0309", "text": "Complete waste of money; packaging is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0310", "text": "The desk lamp is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0311", "text": "Decent desk lamp for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0312", "text": "The speaker works smoothly, build quality is outstanding, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0313", "text": "Absolutely love this headset! Fast shipping and crisp durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0314", "text": "Terrible laptop. The installation failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0315", "text": "Complete waste of money; installation is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0316", "text": "The headset is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0317", "text": "Decent desk lamp for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0318", "text": "The headset works smoothly, build quality is impressive, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0319", "text": "Absolutely love this wireless mouse! Fast shipping and reliable durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0320", "text": "Terrible wireless mouse. The screen failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0321", "text": "Complete waste of money; installation is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0322", "text": "The desk lamp is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0323", "text": "Decent desk lamp for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0324", "text": "The coffee maker works smoothly, build quality is impressive, and installation exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0325", "text": "Absolutely love this desk lamp! Fast shipping and crisp audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0326", "text": "Terrible speaker. The installation failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0327", "text": "Complete waste of money; audio clarity is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0328", "text": "The coffee maker is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0329", "text": "Decent software suite for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0330", "text": "The speaker works smoothly, build quality is sturdy, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0331", "text": "Absolutely love this laptop! Fast shipping and outstanding packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0332", "text": "Terrible desk lamp. The audio clarity failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0333", "text": "Complete waste of money; user interface is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0334", "text": "The desk lamp is average. The screen works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0335", "text": "Decent desk lamp for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0336", "text": "The desk lamp works smoothly, build quality is outstanding, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0337", "text": "Absolutely love this speaker! Fast shipping and outstanding audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0338", "text": "Terrible software suite. The durability failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0339", "text": "Complete waste of money; installation is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0340", "text": "The headset is average. The screen works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0341", "text": "Decent wireless mouse for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0342", "text": "The software suite works smoothly, build quality is sturdy, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0343", "text": "Absolutely love this desk lamp! Fast shipping and crisp user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0344", "text": "Terrible coffee maker. The battery life failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0345", "text": "Complete waste of money; durability is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0346", "text": "The software suite is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0347", "text": "Decent software suite for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0348", "text": "The software suite works smoothly, build quality is crisp, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0349", "text": "Absolutely love this coffee maker! Fast shipping and crisp user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0350", "text": "Terrible desk lamp. The screen failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0351", "text": "Complete waste of money; packaging is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0352", "text": "The headset is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0353", "text": "Decent desk lamp for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0354", "text": "The headset works smoothly, build quality is outstanding, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0355", "text": "Absolutely love this coffee maker! Fast shipping and outstanding battery life.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0356", "text": "Terrible wireless mouse. The screen failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0357", "text": "Complete waste of money; durability is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0358", "text": "The wireless mouse is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0359", "text": "Decent desk lamp for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0360", "text": "The coffee maker works smoothly, build quality is outstanding, and installation exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0361", "text": "Absolutely love this headset! Fast shipping and sturdy audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0362", "text": "Terrible speaker. The installation failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0363", "text": "Complete waste of money; durability is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0364", "text": "The coffee maker is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0365", "text": "Decent speaker for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0366", "text": "The desk lamp works smoothly, build quality is impressive, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0367", "text": "Absolutely love this laptop! Fast shipping and crisp user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0368", "text": "Terrible headset. The user interface failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0369", "text": "Complete waste of money; user interface is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0370", "text": "The wireless mouse is average. The screen works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0371", "text": "Decent speaker for the price, though the screen could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0372", "text": "The software suite works smoothly, build quality is reliable, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0373", "text": "Absolutely love this wireless mouse! Fast shipping and reliable installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0374", "text": "Terrible desk lamp. The user interface failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0375", "text": "Complete waste of money; installation is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0376", "text": "The software suite is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0377", "text": "Decent laptop for the price, though the screen could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0378", "text": "The laptop works smoothly, build quality is outstanding, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0379", "text": "Absolutely love this coffee maker! Fast shipping and crisp user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0380", "text": "Terrible wireless mouse. The battery life failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0381", "text": "Complete waste of money; packaging is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0382", "text": "The software suite is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0383", "text": "Decent coffee maker for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0384", "text": "The desk lamp works smoothly, build quality is sturdy, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0385", "text": "Absolutely love this laptop! Fast shipping and crisp battery life.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0386", "text": "Terrible headset. The battery life failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0387", "text": "Complete waste of money; durability is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0388", "text": "The desk lamp is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0389", "text": "Decent wireless mouse for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0390", "text": "The wireless mouse works smoothly, build quality is outstanding, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0391", "text": "Absolutely love this speaker! Fast shipping and impressive durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0392", "text": "Terrible coffee maker. The audio clarity failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0393", "text": "Complete waste of money; user interface is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0394", "text": "The coffee maker is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0395", "text": "Decent coffee maker for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0396", "text": "The headset works smoothly, build quality is sturdy, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0397", "text": "Absolutely love this laptop! Fast shipping and outstanding user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0398", "text": "Terrible coffee maker. The battery life failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0399", "text": "Complete waste of money; battery life is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0400", "text": "The wireless mouse is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0401", "text": "Decent software suite for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0402", "text": "The software suite works smoothly, build quality is crisp, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0403", "text": "Absolutely love this laptop! Fast shipping and impressive packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0404", "text": "Terrible headset. The durability failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0405", "text": "Complete waste of money; battery life is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0406", "text": "The software suite is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0407", "text": "Decent headset for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0408", "text": "The speaker works smoothly, build quality is impressive, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0409", "text": "Absolutely love this desk lamp! Fast shipping and impressive durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0410", "text": "Terrible wireless mouse. The durability failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0411", "text": "Complete waste of money; installation is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0412", "text": "The software suite is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0413", "text": "Decent wireless mouse for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0414", "text": "The headset works smoothly, build quality is outstanding, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0415", "text": "Absolutely love this desk lamp! Fast shipping and reliable packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0416", "text": "Terrible coffee maker. The audio clarity failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0417", "text": "Complete waste of money; installation is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0418", "text": "The wireless mouse is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0419", "text": "Decent headset for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0420", "text": "The desk lamp works smoothly, build quality is crisp, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0421", "text": "Absolutely love this desk lamp! Fast shipping and sturdy audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0422", "text": "Terrible coffee maker. The audio clarity failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0423", "text": "Complete waste of money; packaging is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0424", "text": "The coffee maker is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0425", "text": "Decent coffee maker for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0426", "text": "The headset works smoothly, build quality is impressive, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0427", "text": "Absolutely love this laptop! Fast shipping and crisp screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0428", "text": "Terrible speaker. The screen failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0429", "text": "Complete waste of money; battery life is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0430", "text": "The desk lamp is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0431", "text": "Decent coffee maker for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0432", "text": "The wireless mouse works smoothly, build quality is crisp, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0433", "text": "Absolutely love this coffee maker! Fast shipping and outstanding user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0434", "text": "Terrible laptop. The audio clarity failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0435", "text": "Complete waste of money; audio clarity is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0436", "text": "The desk lamp is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0437", "text": "Decent laptop for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0438", "text": "The headset works smoothly, build quality is impressive, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0439", "text": "Absolutely love this speaker! Fast shipping and crisp durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0440", "text": "Terrible coffee maker. The user interface failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0441", "text": "Complete waste of money; packaging is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0442", "text": "The laptop is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0443", "text": "Decent headset for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0444", "text": "The wireless mouse works smoothly, build quality is outstanding, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0445", "text": "Absolutely love this wireless mouse! Fast shipping and crisp screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0446", "text": "Terrible desk lamp. The user interface failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0447", "text": "Complete waste of money; screen is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0448", "text": "The headset is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0449", "text": "Decent headset for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0450", "text": "The speaker works smoothly, build quality is impressive, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0451", "text": "Absolutely love this desk lamp! Fast shipping and impressive packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0452", "text": "Terrible speaker. The durability failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0453", "text": "Complete waste of money; battery life is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0454", "text": "The desk lamp is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0455", "text": "Decent laptop for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0456", "text": "The software suite works smoothly, build quality is sturdy, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0457", "text": "Absolutely love this laptop! Fast shipping and crisp installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0458", "text": "Terrible desk lamp. The user interface failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0459", "text": "Complete waste of money; packaging is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0460", "text": "The wireless mouse is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0461", "text": "Decent speaker for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0462", "text": "The wireless mouse works smoothly, build quality is impressive, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0463", "text": "Absolutely love this laptop! Fast shipping and outstanding audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0464", "text": "Terrible desk lamp. The battery life failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0465", "text": "Complete waste of money; screen is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0466", "text": "The wireless mouse is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0467", "text": "Decent software suite for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0468", "text": "The coffee maker works smoothly, build quality is crisp, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0469", "text": "Absolutely love this laptop! Fast shipping and crisp user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0470", "text": "Terrible software suite. The battery life failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0471", "text": "Complete waste of money; installation is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0472", "text": "The software suite is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0473", "text": "Decent software suite for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0474", "text": "The wireless mouse works smoothly, build quality is outstanding, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0475", "text": "Absolutely love this wireless mouse! Fast shipping and crisp audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0476", "text": "Terrible desk lamp. The durability failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0477", "text": "Complete waste of money; durability is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0478", "text": "The software suite is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0479", "text": "Decent headset for the price, though the screen could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0480", "text": "The headset works smoothly, build quality is reliable, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0481", "text": "Absolutely love this laptop! Fast shipping and outstanding installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0482", "text": "Terrible speaker. The packaging failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0483", "text": "Complete waste of money; installation is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0484", "text": "The wireless mouse is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0485", "text": "Decent headset for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0486", "text": "The desk lamp works smoothly, build quality is outstanding, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0487", "text": "Absolutely love this software suite! Fast shipping and reliable durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0488", "text": "Terrible wireless mouse. The installation failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0489", "text": "Complete waste of money; screen is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0490", "text": "The speaker is average. The screen works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0491", "text": "Decent coffee maker for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0492", "text": "The wireless mouse works smoothly, build quality is sturdy, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0493", "text": "Absolutely love this speaker! Fast shipping and impressive screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0494", "text": "Terrible speaker. The installation failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0495", "text": "Complete waste of money; installation is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0496", "text": "The desk lamp is average. The user interface works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0497", "text": "Decent software suite for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0498", "text": "The coffee maker works smoothly, build quality is reliable, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0499", "text": "Absolutely love this laptop! Fast shipping and sturdy screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0500", "text": "Terrible laptop. The audio clarity failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0501", "text": "Complete waste of money; installation is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0502", "text": "The laptop is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0503", "text": "Decent software suite for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0504", "text": "The headset works smoothly, build quality is crisp, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0505", "text": "Absolutely love this desk lamp! Fast shipping and reliable user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0506", "text": "Terrible coffee maker. The packaging failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0507", "text": "Complete waste of money; installation is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0508", "text": "The wireless mouse is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0509", "text": "Decent coffee maker for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0510", "text": "The software suite works smoothly, build quality is outstanding, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0511", "text": "Absolutely love this coffee maker! Fast shipping and impressive durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0512", "text": "Terrible laptop. The battery life failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0513", "text": "Complete waste of money; battery life is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0514", "text": "The headset is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0515", "text": "Decent coffee maker for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0516", "text": "The headset works smoothly, build quality is sturdy, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0517", "text": "Absolutely love this desk lamp! Fast shipping and outstanding durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0518", "text": "Terrible software suite. The battery life failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0519", "text": "Complete waste of money; user interface is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0520", "text": "The laptop is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0521", "text": "Decent desk lamp for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0522", "text": "The desk lamp works smoothly, build quality is crisp, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0523", "text": "Absolutely love this software suite! Fast shipping and outstanding screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0524", "text": "Terrible desk lamp. The user interface failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0525", "text": "Complete waste of money; installation is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0526", "text": "The speaker is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0527", "text": "Decent desk lamp for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0528", "text": "The laptop works smoothly, build quality is sturdy, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0529", "text": "Absolutely love this software suite! Fast shipping and outstanding screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0530", "text": "Terrible laptop. The installation failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0531", "text": "Complete waste of money; user interface is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0532", "text": "The software suite is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0533", "text": "Decent software suite for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0534", "text": "The software suite works smoothly, build quality is crisp, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0535", "text": "Absolutely love this coffee maker! Fast shipping and sturdy durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0536", "text": "Terrible software suite. The screen failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0537", "text": "Complete waste of money; user interface is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0538", "text": "The speaker is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0539", "text": "Decent coffee maker for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0540", "text": "The software suite works smoothly, build quality is outstanding, and installation exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0541", "text": "Absolutely love this software suite! Fast shipping and crisp durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0542", "text": "Terrible coffee maker. The packaging failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0543", "text": "Complete waste of money; audio clarity is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0544", "text": "The laptop is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0545", "text": "Decent coffee maker for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0546", "text": "The desk lamp works smoothly, build quality is sturdy, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0547", "text": "Absolutely love this wireless mouse! Fast shipping and reliable user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0548", "text": "Terrible headset. The user interface failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0549", "text": "Complete waste of money; screen is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0550", "text": "The speaker is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0551", "text": "Decent coffee maker for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0552", "text": "The headset works smoothly, build quality is sturdy, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0553", "text": "Absolutely love this software suite! Fast shipping and outstanding audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0554", "text": "Terrible headset. The packaging failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0555", "text": "Complete waste of money; durability is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0556", "text": "The laptop is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0557", "text": "Decent wireless mouse for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0558", "text": "The software suite works smoothly, build quality is crisp, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0559", "text": "Absolutely love this headset! Fast shipping and crisp packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0560", "text": "Terrible headset. The battery life failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0561", "text": "Complete waste of money; screen is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0562", "text": "The speaker is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0563", "text": "Decent desk lamp for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0564", "text": "The software suite works smoothly, build quality is reliable, and installation exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0565", "text": "Absolutely love this speaker! Fast shipping and impressive installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0566", "text": "Terrible laptop. The screen failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0567", "text": "Complete waste of money; audio clarity is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0568", "text": "The wireless mouse is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0569", "text": "Decent speaker for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0570", "text": "The laptop works smoothly, build quality is crisp, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0571", "text": "Absolutely love this desk lamp! Fast shipping and sturdy durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0572", "text": "Terrible coffee maker. The user interface failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0573", "text": "Complete waste of money; screen is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0574", "text": "The coffee maker is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0575", "text": "Decent headset for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0576", "text": "The headset works smoothly, build quality is reliable, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0577", "text": "Absolutely love this wireless mouse! Fast shipping and outstanding user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0578", "text": "Terrible wireless mouse. The screen failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0579", "text": "Complete waste of money; installation is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0580", "text": "The wireless mouse is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0581", "text": "Decent headset for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0582", "text": "The headset works smoothly, build quality is crisp, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0583", "text": "Absolutely love this wireless mouse! Fast shipping and impressive battery life.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0584", "text": "Terrible wireless mouse. The packaging failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0585", "text": "Complete waste of money; packaging is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0586", "text": "The speaker is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0587", "text": "Decent laptop for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0588", "text": "The desk lamp works smoothly, build quality is impressive, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0589", "text": "Absolutely love this wireless mouse! Fast shipping and outstanding durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0590", "text": "Terrible desk lamp. The packaging failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0591", "text": "Complete waste of money; screen is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0592", "text": "The coffee maker is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0593", "text": "Decent coffee maker for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0594", "text": "The headset works smoothly, build quality is impressive, and installation exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0595", "text": "Absolutely love this software suite! Fast shipping and crisp user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0596", "text": "Terrible coffee maker. The screen failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0597", "text": "Complete waste of money; battery life is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0598", "text": "The coffee maker is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0599", "text": "Decent headset for the price, though the screen could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0600", "text": "The software suite works smoothly, build quality is impressive, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0601", "text": "Absolutely love this headset! Fast shipping and reliable user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0602", "text": "Terrible wireless mouse. The durability failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0603", "text": "Complete waste of money; screen is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0604", "text": "The coffee maker is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0605", "text": "Decent laptop for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0606", "text": "The coffee maker works smoothly, build quality is reliable, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0607", "text": "Absolutely love this software suite! Fast shipping and outstanding battery life.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0608", "text": "Terrible coffee maker. The packaging failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0609", "text": "Complete waste of money; battery life is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0610", "text": "The headset is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0611", "text": "Decent software suite for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0612", "text": "The wireless mouse works smoothly, build quality is reliable, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0613", "text": "Absolutely love this wireless mouse! Fast shipping and outstanding installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0614", "text": "Terrible wireless mouse. The audio clarity failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0615", "text": "Complete waste of money; packaging is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0616", "text": "The headset is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0617", "text": "Decent speaker for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0618", "text": "The speaker works smoothly, build quality is reliable, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0619", "text": "Absolutely love this wireless mouse! Fast shipping and impressive audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0620", "text": "Terrible laptop. The battery life failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0621", "text": "Complete waste of money; audio clarity is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0622", "text": "The headset is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0623", "text": "Decent software suite for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0624", "text": "The coffee maker works smoothly, build quality is crisp, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0625", "text": "Absolutely love this software suite! Fast shipping and impressive packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0626", "text": "Terrible coffee maker. The durability failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0627", "text": "Complete waste of money; user interface is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0628", "text": "The software suite is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0629", "text": "Decent wireless mouse for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0630", "text": "The coffee maker works smoothly, build quality is impressive, and installation exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0631", "text": "Absolutely love this headset! Fast shipping and outstanding durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0632", "text": "Terrible coffee maker. The screen failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0633", "text": "Complete waste of money; user interface is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0634", "text": "The speaker is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0635", "text": "Decent wireless mouse for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0636", "text": "The laptop works smoothly, build quality is crisp, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0637", "text": "Absolutely love this headset! Fast shipping and reliable audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0638", "text": "Terrible wireless mouse. The user interface failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0639", "text": "Complete waste of money; user interface is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0640", "text": "The wireless mouse is average. The screen works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0641", "text": "Decent desk lamp for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0642", "text": "The software suite works smoothly, build quality is sturdy, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0643", "text": "Absolutely love this software suite! Fast shipping and crisp packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0644", "text": "Terrible wireless mouse. The audio clarity failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0645", "text": "Complete waste of money; packaging is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0646", "text": "The software suite is average. The user interface works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0647", "text": "Decent desk lamp for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0648", "text": "The coffee maker works smoothly, build quality is impressive, and installation exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0649", "text": "Absolutely love this software suite! Fast shipping and impressive battery life.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0650", "text": "Terrible coffee maker. The audio clarity failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0651", "text": "Complete waste of money; battery life is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0652", "text": "The software suite is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0653", "text": "Decent headset for the price, though the screen could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0654", "text": "The wireless mouse works smoothly, build quality is crisp, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0655", "text": "Absolutely love this laptop! Fast shipping and impressive packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0656", "text": "Terrible headset. The battery life failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0657", "text": "Complete waste of money; screen is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0658", "text": "The coffee maker is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0659", "text": "Decent desk lamp for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0660", "text": "The wireless mouse works smoothly, build quality is sturdy, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0661", "text": "Absolutely love this coffee maker! Fast shipping and reliable durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0662", "text": "Terrible software suite. The installation failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0663", "text": "Complete waste of money; packaging is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0664", "text": "The desk lamp is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0665", "text": "Decent coffee maker for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0666", "text": "The speaker works smoothly, build quality is sturdy, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0667", "text": "Absolutely love this desk lamp! Fast shipping and crisp user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0668", "text": "Terrible laptop. The installation failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0669", "text": "Complete waste of money; installation is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0670", "text": "The desk lamp is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0671", "text": "Decent headset for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0672", "text": "The software suite works smoothly, build quality is outstanding, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0673", "text": "Absolutely love this headset! Fast shipping and sturdy durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0674", "text": "Terrible desk lamp. The screen failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0675", "text": "Complete waste of money; installation is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0676", "text": "The headset is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0677", "text": "Decent wireless mouse for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0678", "text": "The desk lamp works smoothly, build quality is reliable, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0679", "text": "Absolutely love this coffee maker! Fast shipping and reliable installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0680", "text": "Terrible software suite. The audio clarity failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0681", "text": "Complete waste of money; installation is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0682", "text": "The wireless mouse is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0683", "text": "Decent software suite for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0684", "text": "The laptop works smoothly, build quality is outstanding, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0685", "text": "Absolutely love this software suite! Fast shipping and sturdy screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0686", "text": "Terrible desk lamp. The user interface failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0687", "text": "Complete waste of money; installation is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0688", "text": "The headset is average. The screen works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0689", "text": "Decent headset for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0690", "text": "The coffee maker works smoothly, build quality is impressive, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0691", "text": "Absolutely love this speaker! Fast shipping and reliable packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0692", "text": "Terrible desk lamp. The user interface failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0693", "text": "Complete waste of money; audio clarity is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0694", "text": "The laptop is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0695", "text": "Decent speaker for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0696", "text": "The wireless mouse works smoothly, build quality is reliable, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0697", "text": "Absolutely love this software suite! Fast shipping and impressive user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0698", "text": "Terrible laptop. The durability failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0699", "text": "Complete waste of money; battery life is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0700", "text": "The speaker is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0701", "text": "Decent wireless mouse for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0702", "text": "The laptop works smoothly, build quality is sturdy, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0703", "text": "Absolutely love this desk lamp! Fast shipping and sturdy battery life.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0704", "text": "Terrible speaker. The battery life failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0705", "text": "Complete waste of money; battery life is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0706", "text": "The desk lamp is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0707", "text": "Decent laptop for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0708", "text": "The coffee maker works smoothly, build quality is reliable, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0709", "text": "Absolutely love this software suite! Fast shipping and sturdy audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0710", "text": "Terrible coffee maker. The battery life failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0711", "text": "Complete waste of money; user interface is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0712", "text": "The headset is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0713", "text": "Decent headset for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0714", "text": "The speaker works smoothly, build quality is crisp, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0715", "text": "Absolutely love this desk lamp! Fast shipping and impressive durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0716", "text": "Terrible wireless mouse. The audio clarity failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0717", "text": "Complete waste of money; installation is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0718", "text": "The headset is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0719", "text": "Decent speaker for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0720", "text": "The speaker works smoothly, build quality is reliable, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0721", "text": "Absolutely love this laptop! Fast shipping and impressive battery life.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0722", "text": "Terrible coffee maker. The packaging failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0723", "text": "Complete waste of money; battery life is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0724", "text": "The headset is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0725", "text": "Decent headset for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0726", "text": "The speaker works smoothly, build quality is impressive, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0727", "text": "Absolutely love this wireless mouse! Fast shipping and crisp packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0728", "text": "Terrible software suite. The screen failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0729", "text": "Complete waste of money; installation is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0730", "text": "The wireless mouse is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0731", "text": "Decent wireless mouse for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0732", "text": "The desk lamp works smoothly, build quality is sturdy, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0733", "text": "Absolutely love this software suite! Fast shipping and sturdy durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0734", "text": "Terrible headset. The installation failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0735", "text": "Complete waste of money; packaging is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0736", "text": "The speaker is average. The screen works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0737", "text": "Decent speaker for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0738", "text": "The coffee maker works smoothly, build quality is impressive, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0739", "text": "Absolutely love this headset! Fast shipping and reliable audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0740", "text": "Terrible headset. The installation failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0741", "text": "Complete waste of money; installation is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0742", "text": "The desk lamp is average. The user interface works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0743", "text": "Decent software suite for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0744", "text": "The laptop works smoothly, build quality is outstanding, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0745", "text": "Absolutely love this speaker! Fast shipping and impressive user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0746", "text": "Terrible headset. The audio clarity failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0747", "text": "Complete waste of money; battery life is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0748", "text": "The desk lamp is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0749", "text": "Decent desk lamp for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0750", "text": "The headset works smoothly, build quality is crisp, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0751", "text": "Absolutely love this coffee maker! Fast shipping and impressive audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0752", "text": "Terrible software suite. The installation failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0753", "text": "Complete waste of money; audio clarity is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0754", "text": "The speaker is average. The user interface works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0755", "text": "Decent software suite for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0756", "text": "The wireless mouse works smoothly, build quality is reliable, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0757", "text": "Absolutely love this laptop! Fast shipping and impressive installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0758", "text": "Terrible wireless mouse. The durability failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0759", "text": "Complete waste of money; screen is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0760", "text": "The coffee maker is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0761", "text": "Decent wireless mouse for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0762", "text": "The speaker works smoothly, build quality is sturdy, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0763", "text": "Absolutely love this coffee maker! Fast shipping and crisp screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0764", "text": "Terrible headset. The durability failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0765", "text": "Complete waste of money; packaging is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0766", "text": "The laptop is average. The user interface works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0767", "text": "Decent speaker for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0768", "text": "The speaker works smoothly, build quality is reliable, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0769", "text": "Absolutely love this desk lamp! Fast shipping and outstanding screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0770", "text": "Terrible wireless mouse. The audio clarity failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0771", "text": "Complete waste of money; durability is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0772", "text": "The desk lamp is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0773", "text": "Decent wireless mouse for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0774", "text": "The laptop works smoothly, build quality is crisp, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0775", "text": "Absolutely love this software suite! Fast shipping and impressive battery life.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0776", "text": "Terrible speaker. The screen failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0777", "text": "Complete waste of money; screen is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0778", "text": "The wireless mouse is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0779", "text": "Decent software suite for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0780", "text": "The software suite works smoothly, build quality is sturdy, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0781", "text": "Absolutely love this headset! Fast shipping and reliable durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0782", "text": "Terrible desk lamp. The user interface failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0783", "text": "Complete waste of money; audio clarity is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0784", "text": "The wireless mouse is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0785", "text": "Decent desk lamp for the price, though the screen could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0786", "text": "The speaker works smoothly, build quality is crisp, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0787", "text": "Absolutely love this speaker! Fast shipping and impressive battery life.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0788", "text": "Terrible headset. The screen failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0789", "text": "Complete waste of money; battery life is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0790", "text": "The wireless mouse is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0791", "text": "Decent speaker for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0792", "text": "The wireless mouse works smoothly, build quality is sturdy, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0793", "text": "Absolutely love this software suite! Fast shipping and impressive screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0794", "text": "Terrible wireless mouse. The user interface failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0795", "text": "Complete waste of money; audio clarity is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0796", "text": "The wireless mouse is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0797", "text": "Decent laptop for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0798", "text": "The software suite works smoothly, build quality is impressive, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0799", "text": "Absolutely love this coffee maker! Fast shipping and crisp user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0800", "text": "Terrible desk lamp. The installation failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0801", "text": "Complete waste of money; installation is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0802", "text": "The coffee maker is average. The screen works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0803", "text": "Decent laptop for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0804", "text": "The speaker works smoothly, build quality is outstanding, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0805", "text": "Absolutely love this software suite! Fast shipping and sturdy screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0806", "text": "Terrible desk lamp. The audio clarity failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0807", "text": "Complete waste of money; battery life is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0808", "text": "The coffee maker is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0809", "text": "Decent headset for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0810", "text": "The coffee maker works smoothly, build quality is impressive, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0811", "text": "Absolutely love this coffee maker! Fast shipping and outstanding battery life.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0812", "text": "Terrible software suite. The packaging failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0813", "text": "Complete waste of money; user interface is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0814", "text": "The laptop is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0815", "text": "Decent speaker for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0816", "text": "The wireless mouse works smoothly, build quality is reliable, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0817", "text": "Absolutely love this headset! Fast shipping and crisp screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0818", "text": "Terrible software suite. The audio clarity failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0819", "text": "Complete waste of money; audio clarity is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0820", "text": "The software suite is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0821", "text": "Decent software suite for the price, though the screen could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0822", "text": "The wireless mouse works smoothly, build quality is sturdy, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0823", "text": "Absolutely love this headset! Fast shipping and outstanding installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0824", "text": "Terrible software suite. The user interface failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0825", "text": "Complete waste of money; user interface is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0826", "text": "The software suite is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0827", "text": "Decent software suite for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0828", "text": "The coffee maker works smoothly, build quality is reliable, and installation exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0829", "text": "Absolutely love this software suite! Fast shipping and sturdy installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0830", "text": "Terrible speaker. The screen failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0831", "text": "Complete waste of money; user interface is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0832", "text": "The laptop is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0833", "text": "Decent wireless mouse for the price, though the screen could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0834", "text": "The desk lamp works smoothly, build quality is reliable, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0835", "text": "Absolutely love this speaker! Fast shipping and outstanding installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0836", "text": "Terrible desk lamp. The audio clarity failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0837", "text": "Complete waste of money; installation is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0838", "text": "The speaker is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0839", "text": "Decent wireless mouse for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0840", "text": "The wireless mouse works smoothly, build quality is sturdy, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0841", "text": "Absolutely love this laptop! Fast shipping and crisp user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0842", "text": "Terrible wireless mouse. The durability failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0843", "text": "Complete waste of money; screen is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0844", "text": "The desk lamp is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0845", "text": "Decent desk lamp for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0846", "text": "The speaker works smoothly, build quality is outstanding, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0847", "text": "Absolutely love this laptop! Fast shipping and reliable installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0848", "text": "Terrible desk lamp. The packaging failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0849", "text": "Complete waste of money; packaging is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0850", "text": "The software suite is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0851", "text": "Decent desk lamp for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0852", "text": "The laptop works smoothly, build quality is outstanding, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0853", "text": "Absolutely love this coffee maker! Fast shipping and outstanding battery life.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0854", "text": "Terrible software suite. The installation failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0855", "text": "Complete waste of money; screen is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0856", "text": "The software suite is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0857", "text": "Decent desk lamp for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0858", "text": "The laptop works smoothly, build quality is outstanding, and installation exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0859", "text": "Absolutely love this laptop! Fast shipping and crisp user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0860", "text": "Terrible desk lamp. The user interface failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0861", "text": "Complete waste of money; screen is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0862", "text": "The software suite is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0863", "text": "Decent headset for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0864", "text": "The headset works smoothly, build quality is sturdy, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0865", "text": "Absolutely love this laptop! Fast shipping and impressive durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0866", "text": "Terrible coffee maker. The packaging failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0867", "text": "Complete waste of money; durability is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0868", "text": "The software suite is average. The user interface works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0869", "text": "Decent laptop for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0870", "text": "The software suite works smoothly, build quality is reliable, and installation exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0871", "text": "Absolutely love this laptop! Fast shipping and sturdy installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0872", "text": "Terrible desk lamp. The installation failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0873", "text": "Complete waste of money; audio clarity is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0874", "text": "The software suite is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0875", "text": "Decent headset for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0876", "text": "The wireless mouse works smoothly, build quality is reliable, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0877", "text": "Absolutely love this laptop! Fast shipping and crisp screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0878", "text": "Terrible headset. The installation failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0879", "text": "Complete waste of money; audio clarity is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0880", "text": "The wireless mouse is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0881", "text": "Decent coffee maker for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0882", "text": "The wireless mouse works smoothly, build quality is sturdy, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0883", "text": "Absolutely love this headset! Fast shipping and crisp screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0884", "text": "Terrible wireless mouse. The battery life failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0885", "text": "Complete waste of money; screen is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0886", "text": "The wireless mouse is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0887", "text": "Decent desk lamp for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0888", "text": "The coffee maker works smoothly, build quality is outstanding, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0889", "text": "Absolutely love this laptop! Fast shipping and reliable user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0890", "text": "Terrible laptop. The installation failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0891", "text": "Complete waste of money; screen is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0892", "text": "The desk lamp is average. The user interface works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0893", "text": "Decent wireless mouse for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0894", "text": "The software suite works smoothly, build quality is impressive, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0895", "text": "Absolutely love this wireless mouse! Fast shipping and outstanding user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0896", "text": "Terrible wireless mouse. The screen failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0897", "text": "Complete waste of money; user interface is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0898", "text": "The speaker is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0899", "text": "Decent software suite for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0900", "text": "The speaker works smoothly, build quality is reliable, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0901", "text": "Absolutely love this speaker! Fast shipping and impressive durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0902", "text": "Terrible speaker. The durability failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0903", "text": "Complete waste of money; packaging is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0904", "text": "The speaker is average. The screen works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0905", "text": "Decent software suite for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0906", "text": "The wireless mouse works smoothly, build quality is crisp, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0907", "text": "Absolutely love this software suite! Fast shipping and crisp packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0908", "text": "Terrible desk lamp. The user interface failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0909", "text": "Complete waste of money; user interface is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0910", "text": "The software suite is average. The user interface works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0911", "text": "Decent headset for the price, though the screen could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0912", "text": "The speaker works smoothly, build quality is sturdy, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0913", "text": "Absolutely love this headset! Fast shipping and crisp packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0914", "text": "Terrible coffee maker. The audio clarity failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0915", "text": "Complete waste of money; packaging is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0916", "text": "The coffee maker is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0917", "text": "Decent laptop for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0918", "text": "The desk lamp works smoothly, build quality is crisp, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0919", "text": "Absolutely love this speaker! Fast shipping and sturdy packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0920", "text": "Terrible coffee maker. The user interface failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0921", "text": "Complete waste of money; installation is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0922", "text": "The wireless mouse is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0923", "text": "Decent speaker for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0924", "text": "The laptop works smoothly, build quality is sturdy, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0925", "text": "Absolutely love this laptop! Fast shipping and reliable user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0926", "text": "Terrible coffee maker. The battery life failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0927", "text": "Complete waste of money; screen is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0928", "text": "The speaker is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0929", "text": "Decent software suite for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0930", "text": "The laptop works smoothly, build quality is crisp, and audio clarity exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0931", "text": "Absolutely love this coffee maker! Fast shipping and outstanding durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0932", "text": "Terrible laptop. The screen failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0933", "text": "Complete waste of money; packaging is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0934", "text": "The desk lamp is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0935", "text": "Decent desk lamp for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0936", "text": "The desk lamp works smoothly, build quality is sturdy, and screen exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0937", "text": "Absolutely love this headset! Fast shipping and outstanding audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0938", "text": "Terrible laptop. The installation failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0939", "text": "Complete waste of money; audio clarity is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0940", "text": "The laptop is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0941", "text": "Decent wireless mouse for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0942", "text": "The software suite works smoothly, build quality is reliable, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0943", "text": "Absolutely love this coffee maker! Fast shipping and sturdy packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0944", "text": "Terrible laptop. The battery life failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0945", "text": "Complete waste of money; durability is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0946", "text": "The coffee maker is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0947", "text": "Decent software suite for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0948", "text": "The wireless mouse works smoothly, build quality is impressive, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0949", "text": "Absolutely love this software suite! Fast shipping and outstanding user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0950", "text": "Terrible headset. The packaging failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0951", "text": "Complete waste of money; durability is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0952", "text": "The desk lamp is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0953", "text": "Decent coffee maker for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0954", "text": "The desk lamp works smoothly, build quality is outstanding, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0955", "text": "Absolutely love this laptop! Fast shipping and crisp installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0956", "text": "Terrible coffee maker. The user interface failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0957", "text": "Complete waste of money; packaging is defective and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0958", "text": "The speaker is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0959", "text": "Decent laptop for the price, though the battery life could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0960", "text": "The laptop works smoothly, build quality is sturdy, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0961", "text": "Absolutely love this software suite! Fast shipping and impressive durability.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0962", "text": "Terrible coffee maker. The durability failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0963", "text": "Complete waste of money; packaging is sluggish and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0964", "text": "The headset is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0965", "text": "Decent laptop for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0966", "text": "The wireless mouse works smoothly, build quality is sturdy, and installation exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0967", "text": "Absolutely love this desk lamp! Fast shipping and outstanding user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0968", "text": "Terrible desk lamp. The audio clarity failed after two days and customer support was unresponsive.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0969", "text": "Complete waste of money; battery life is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0970", "text": "The coffee maker is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0971", "text": "Decent software suite for the price, though the durability could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0972", "text": "The laptop works smoothly, build quality is reliable, and durability exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0973", "text": "Absolutely love this headset! Fast shipping and crisp audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0974", "text": "Terrible wireless mouse. The user interface failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0975", "text": "Complete waste of money; screen is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0976", "text": "The speaker is average. The battery life works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0977", "text": "Decent software suite for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0978", "text": "The desk lamp works smoothly, build quality is outstanding, and packaging exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0979", "text": "Absolutely love this coffee maker! Fast shipping and crisp packaging.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0980", "text": "Terrible coffee maker. The user interface failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0981", "text": "Complete waste of money; screen is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0982", "text": "The wireless mouse is average. The durability works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0983", "text": "Decent desk lamp for the price, though the packaging could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0984", "text": "The speaker works smoothly, build quality is outstanding, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0985", "text": "Absolutely love this laptop! Fast shipping and crisp audio clarity.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0986", "text": "Terrible headset. The screen failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0987", "text": "Complete waste of money; durability is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0988", "text": "The software suite is average. The screen works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0989", "text": "Decent software suite for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0990", "text": "The software suite works smoothly, build quality is impressive, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0991", "text": "Absolutely love this headset! Fast shipping and impressive screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0992", "text": "Terrible coffee maker. The battery life failed after two days and customer support was disappointing.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0993", "text": "Complete waste of money; user interface is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0994", "text": "The laptop is average. The packaging works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0995", "text": "Decent software suite for the price, though the screen could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0996", "text": "The speaker works smoothly, build quality is impressive, and installation exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0997", "text": "Absolutely love this coffee maker! Fast shipping and impressive installation.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0998", "text": "Terrible speaker. The user interface failed after two days and customer support was sluggish.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_0999", "text": "Complete waste of money; user interface is flimsy and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1000", "text": "The laptop is average. The audio clarity works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1001", "text": "Decent wireless mouse for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1002", "text": "The laptop works smoothly, build quality is sturdy, and user interface exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1003", "text": "Absolutely love this laptop! Fast shipping and impressive screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1004", "text": "Terrible coffee maker. The audio clarity failed after two days and customer support was flimsy.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1005", "text": "Complete waste of money; installation is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1006", "text": "The headset is average. The user interface works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1007", "text": "Decent desk lamp for the price, though the installation could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1008", "text": "The wireless mouse works smoothly, build quality is impressive, and battery life exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1009", "text": "Absolutely love this desk lamp! Fast shipping and sturdy user interface.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1010", "text": "Terrible wireless mouse. The packaging failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1011", "text": "Complete waste of money; screen is disappointing and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1012", "text": "The software suite is average. The user interface works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1013", "text": "Decent desk lamp for the price, though the user interface could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1014", "text": "The coffee maker works smoothly, build quality is reliable, and installation exceeded expectations.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1015", "text": "Absolutely love this headset! Fast shipping and impressive screen.", "synthetic_intent": "POSITIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1016", "text": "Terrible headset. The battery life failed after two days and customer support was defective.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1017", "text": "Complete waste of money; installation is unresponsive and stopped working.", "synthetic_intent": "NEGATIVE", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1018", "text": "The wireless mouse is average. The installation works as expected, nothing extraordinary.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}
+{"id": "syn_1019", "text": "Decent software suite for the price, though the audio clarity could be slightly better.", "synthetic_intent": "NEUTRAL", "data_origin": "SYNTHETIC_BENCHMARK_ONLY"}

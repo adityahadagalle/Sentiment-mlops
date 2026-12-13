@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Model weights & local DBs (mounted/retrieved, never committed to Git)
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.npz
+*.db
+mlruns/
+mlartifacts/
+
+# Logs & OS
+*.log
+logs/
+.DS_Store
+Thumbs.db
+.env

@@ -1,0 +1,51 @@
+{
+  "title": "SentimentAI Enterprise — MLOps Operational Dashboard",
+  "uid": "sentimentai-mlops-v1",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "10s",
+  "panels": [
+    {
+      "id": 1,
+      "type": "stat",
+      "title": "Total Inference Requests",
+      "gridPos": {"x": 0, "y": 0, "w": 6, "h": 4},
+      "targets": [{"expr": "sum(sentiment_requests_total)", "refId": "A"}]
+    },
+    {
+      "id": 2,
+      "type": "stat",
+      "title": "Total Inference Errors",
+      "gridPos": {"x": 6, "y": 0, "w": 6, "h": 4},
+      "targets": [{"expr": "sum(sentiment_errors_total)", "refId": "A"}]
+    },
+    {
+      "id": 3,
+      "type": "stat",
+      "title": "Process Memory (MB)",
+      "gridPos": {"x": 12, "y": 0, "w": 6, "h": 4},
+      "targets": [{"expr": "sentiment_process_memory_mb", "refId": "A"}]
+    },
+    {
+      "id": 4,
+      "type": "stat",
+      "title": "Process CPU (%)",
+      "gridPos": {"x": 18, "y": 0, "w": 6, "h": 4},
+      "targets": [{"expr": "sentiment_process_cpu_percent", "refId": "A"}]
+    },
+    {
+      "id": 5,
+      "type": "timeseries",
+      "title": "P95 Inference Latency (s)",
+      "gridPos": {"x": 0, "y": 4, "w": 12, "h": 8},
+      "targets": [{"expr": "histogram_quantile(0.95, sum(rate(sentiment_prediction_latency_seconds_bucket[5m])) by (le, engine))", "refId": "A"}]
+    },
+    {
+      "id": 6,
+      "type": "bargauge",
+      "title": "Engine Availability (1=Ready, 0=Down)",
+      "gridPos": {"x": 12, "y": 4, "w": 12, "h": 8},
+      "targets": [{"expr": "sentiment_engine_available", "refId": "A"}]
+    }
+  ]
+}

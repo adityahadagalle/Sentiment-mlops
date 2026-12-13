@@ -1,0 +1,32 @@
+{
+  "logs": [
+    {
+      "request_id": "803e4b9b-8f3f-4a7c-a1d6-684d32b21d13",
+      "timestamp": "2026-12-13T13:24:52.813699+00:00",
+      "input_source": "api",
+      "engine_used": "all",
+      "model_version": "v3.0.0",
+      "prediction": "POSITIVE",
+      "confidence": 0.9122,
+      "latency_ms": 378.04,
+      "status": "success",
+      "error_details": null,
+      "cpu_percent": 32.4,
+      "memory_mb": 1664.89
+    },
+    {
+      "request_id": "d3498015-d373-44ed-8fd5-370d4bdb8c9d",
+      "timestamp": "2026-12-13T13:24:52.425971+00:00",
+      "input_source": "api",
+      "engine_used": "sentiment",
+      "model_version": "v3.0.0",
+      "prediction": "POSITIVE",
+      "confidence": 0.816,
+      "latency_ms": 316.42,
+      "status": "success",
+      "error_details": null,
+      "cpu_percent": 0.0,
+      "memory_mb": 1523.54
+    }
+  ]
+}

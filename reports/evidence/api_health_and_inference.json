@@ -1,0 +1,95 @@
+{
+  "health": {
+    "status": "healthy",
+    "app_name": "SentimentAI-MLOps",
+    "environment": "development",
+    "engines": {
+      "sentiment": {
+        "status": "active",
+        "model_version": "v3.0.0",
+        "device": "cuda:0"
+      },
+      "absa": {
+        "status": "active",
+        "model_version": "v1.0.0",
+        "device": "cuda:0"
+      },
+      "emotion": {
+        "status": "active",
+        "model_version": "v1.0.0",
+        "device": "cuda:0"
+      },
+      "topic": {
+        "status": "active",
+        "model_version": "v1.0.0",
+        "device": "cpu"
+      }
+    }
+  },
+  "predict_sentiment": {
+    "request_id": "d3498015-d373-44ed-8fd5-370d4bdb8c9d",
+    "engine_used": "sentiment",
+    "model_version": "v3.0.0",
+    "result": {
+      "sentiment": "POSITIVE",
+      "confidence": 0.816,
+      "is_uncertain": false,
+      "probabilities": {
+        "NEGATIVE": 0.0354,
+        "NEUTRAL": 0.1486,
+        "POSITIVE": 0.816
+      }
+    },
+    "latency_ms": 316.42
+  },
+  "predict_all": {
+    "request_id": "803e4b9b-8f3f-4a7c-a1d6-684d32b21d13",
+    "engine_used": "all",
+    "model_version": "v3.0.0",
+    "result": {
+      "sentiment": {
+        "sentiment": "POSITIVE",
+        "confidence": 0.9122,
+        "is_uncertain": false,
+        "probabilities": {
+          "NEGATIVE": 0.0423,
+          "NEUTRAL": 0.0455,
+          "POSITIVE": 0.9122
+        }
+      },
+      "absa": {
+        "aspects": [
+          {
+            "aspect": "build quality",
+            "sentiment": "POSITIVE",
+            "confidence": 0.9794
+          },
+          {
+            "aspect": "shipping",
+            "sentiment": "POSITIVE",
+            "confidence": 0.9764
+          }
+        ],
+        "aspect_count": 2
+      },
+      "emotion": {
+        "top_emotions": [
+          {
+            "emotion": "admiration",
+            "score": 0.9598
+          },
+          {
+            "emotion": "approval",
+            "score": 0.0408
+          },
+          {
+            "emotion": "neutral",
+            "score": 0.0174
+          }
+        ],
+        "primary_emotion": "admiration"
+      }
+    },
+    "latency_ms": 378.04
+  }
+}

@@ -1,0 +1,74 @@
+# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 2794.0
+python_gc_objects_collected_total{generation="1"} 512.0
+python_gc_objects_collected_total{generation="2"} 197.0
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 2487.0
+python_gc_collections_total{generation="1"} 226.0
+python_gc_collections_total{generation="2"} 12.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="11",patchlevel="18",version="3.11.18"} 1.0
+# HELP sentiment_requests_total Total inference API requests
+# TYPE sentiment_requests_total counter
+sentiment_requests_total{endpoint="/api/v1/predict",engine="sentiment",status="200"} 1.0
+sentiment_requests_total{endpoint="/api/v1/predict",engine="all",status="200"} 1.0
+# HELP sentiment_requests_created Total inference API requests
+# TYPE sentiment_requests_created gauge
+sentiment_requests_created{endpoint="/api/v1/predict",engine="sentiment",status="200"} 1.7971682924259713e+09
+sentiment_requests_created{endpoint="/api/v1/predict",engine="all",status="200"} 1.7971682928136997e+09
+# HELP sentiment_errors_total Total inference errors by engine and error type
+# TYPE sentiment_errors_total counter
+# HELP sentiment_prediction_latency_seconds Inference latency in seconds
+# TYPE sentiment_prediction_latency_seconds histogram
+sentiment_prediction_latency_seconds_bucket{engine="sentiment",le="0.005"} 0.0
+sentiment_prediction_latency_seconds_bucket{engine="sentiment",le="0.01"} 0.0
+sentiment_prediction_latency_seconds_bucket{engine="sentiment",le="0.025"} 0.0
+sentiment_prediction_latency_seconds_bucket{engine="sentiment",le="0.05"} 0.0
+sentiment_prediction_latency_seconds_bucket{engine="sentiment",le="0.1"} 0.0
+sentiment_prediction_latency_seconds_bucket{engine="sentiment",le="0.25"} 0.0
+sentiment_prediction_latency_seconds_bucket{engine="sentiment",le="0.5"} 1.0
+sentiment_prediction_latency_seconds_bucket{engine="sentiment",le="1.0"} 1.0
+sentiment_prediction_latency_seconds_bucket{engine="sentiment",le="2.5"} 1.0
+sentiment_prediction_latency_seconds_bucket{engine="sentiment",le="5.0"} 1.0
+sentiment_prediction_latency_seconds_bucket{engine="sentiment",le="10.0"} 1.0
+sentiment_prediction_latency_seconds_bucket{engine="sentiment",le="+Inf"} 1.0
+sentiment_prediction_latency_seconds_count{engine="sentiment"} 1.0
+sentiment_prediction_latency_seconds_sum{engine="sentiment"} 0.3164204000058817
+sentiment_prediction_latency_seconds_bucket{engine="all",le="0.005"} 0.0
+sentiment_prediction_latency_seconds_bucket{engine="all",le="0.01"} 0.0
+sentiment_prediction_latency_seconds_bucket{engine="all",le="0.025"} 0.0
+sentiment_prediction_latency_seconds_bucket{engine="all",le="0.05"} 0.0
+sentiment_prediction_latency_seconds_bucket{engine="all",le="0.1"} 0.0
+sentiment_prediction_latency_seconds_bucket{engine="all",le="0.25"} 0.0
+sentiment_prediction_latency_seconds_bucket{engine="all",le="0.5"} 1.0
+sentiment_prediction_latency_seconds_bucket{engine="all",le="1.0"} 1.0
+sentiment_prediction_latency_seconds_bucket{engine="all",le="2.5"} 1.0
+sentiment_prediction_latency_seconds_bucket{engine="all",le="5.0"} 1.0
+sentiment_prediction_latency_seconds_bucket{engine="all",le="10.0"} 1.0
+sentiment_prediction_latency_seconds_bucket{engine="all",le="+Inf"} 1.0
+sentiment_prediction_latency_seconds_count{engine="all"} 1.0
+sentiment_prediction_latency_seconds_sum{engine="all"} 0.37803969999367837
+# HELP sentiment_prediction_latency_seconds_created Inference latency in seconds
+# TYPE sentiment_prediction_latency_seconds_created gauge
+sentiment_prediction_latency_seconds_created{engine="sentiment"} 1.7971682924259713e+09
+sentiment_prediction_latency_seconds_created{engine="all"} 1.7971682928136997e+09
+# HELP sentiment_engine_available Whether an inference engine is loaded and available (1=yes, 0=no)
+# TYPE sentiment_engine_available gauge
+sentiment_engine_available{engine="sentiment",model_version="v3.0.0",status="active"} 1.0
+sentiment_engine_available{engine="absa",model_version="v1.0.0",status="active"} 1.0
+sentiment_engine_available{engine="emotion",model_version="v1.0.0",status="active"} 1.0
+sentiment_engine_available{engine="topic",model_version="v1.0.0",status="active"} 1.0
+# HELP sentiment_process_cpu_percent Host/process CPU utilization percent
+# TYPE sentiment_process_cpu_percent gauge
+sentiment_process_cpu_percent 28.6
+# HELP sentiment_process_memory_mb Process RSS memory usage in MB
+# TYPE sentiment_process_memory_mb gauge
+sentiment_process_memory_mb 1664.9

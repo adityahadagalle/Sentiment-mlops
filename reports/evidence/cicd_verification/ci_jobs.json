@@ -1,0 +1,134 @@
+﻿[
+    {
+        "name":  "Lint, Pytest \u0026 Security Audit",
+        "status":  "completed",
+        "conclusion":  "success",
+        "html_url":  "https://github.com/adityahadagalle/Sentiment-mlops/actions/runs/49120108140/job/151099239868",
+        "steps":  {
+                      "value":  [
+                                    {
+                                        "name":  "Set up job",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Checkout repository",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Set up Python 3.11",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Install CI dependencies",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Run Ruff linter",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Run Pytest suite with JUnit report",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Upload test report artifact",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Run dependency security audit",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Post Set up Python 3.11",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Post Checkout repository",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Complete job",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    }
+                                ],
+                      "Count":  11
+                  }
+    },
+    {
+        "name":  "Build Backend \u0026 Frontend Docker Images",
+        "status":  "completed",
+        "conclusion":  "success",
+        "html_url":  "https://github.com/adityahadagalle/Sentiment-mlops/actions/runs/49120108140/job/151099721205",
+        "steps":  {
+                      "value":  [
+                                    {
+                                        "name":  "Set up job",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Checkout repository",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Set up Docker Buildx",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Build backend Docker image",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Build frontend Docker image",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Smoke test backend container (/health \u0026 /metrics)",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Post Build frontend Docker image",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Post Build backend Docker image",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Post Set up Docker Buildx",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Post Checkout repository",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Complete job",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    }
+                                ],
+                      "Count":  11
+                  }
+    }
+]

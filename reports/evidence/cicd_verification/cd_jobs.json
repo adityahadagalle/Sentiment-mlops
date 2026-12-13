@@ -1,0 +1,97 @@
+﻿[
+    {
+        "name":  "Build \u0026 Push Images to GHCR",
+        "status":  "completed",
+        "conclusion":  "success",
+        "html_url":  "https://github.com/adityahadagalle/Sentiment-mlops/actions/runs/49120161475/job/151099408210",
+        "steps":  {
+                      "value":  [
+                                    {
+                                        "name":  "Set up job",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Checkout repository",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Set up Docker Buildx",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Authenticate to GHCR",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Extract Docker metadata (Backend)",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Build \u0026 Push Backend Image",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Extract Docker metadata (Frontend)",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Build \u0026 Push Frontend Image",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Verify GHCR image manifest",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Post Build \u0026 Push Frontend Image",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Post Build \u0026 Push Backend Image",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Post Authenticate to GHCR",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Post Set up Docker Buildx",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Post Checkout repository",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    },
+                                    {
+                                        "name":  "Complete job",
+                                        "status":  "completed",
+                                        "conclusion":  "success"
+                                    }
+                                ],
+                      "Count":  15
+                  }
+    },
+    {
+        "name":  "Post-Push Deployment (Requires Configured Hosting Secrets)",
+        "status":  "completed",
+        "conclusion":  "skipped",
+        "html_url":  "https://github.com/adityahadagalle/Sentiment-mlops/actions/runs/49120161475/job/151100375440",
+        "steps":  {
+
+                  }
+    }
+]

@@ -1,0 +1,56 @@
+﻿[
+    {
+        "id":  49120549306,
+        "name":  "CD",
+        "head_sha":  "f7d87e36c3f9cdf96506580ccf4c49801c067a9c",
+        "event":  "workflow_run",
+        "status":  "in_progress",
+        "conclusion":  null,
+        "html_url":  "https://github.com/adityahadagalle/Sentiment-mlops/actions/runs/49120549306"
+    },
+    {
+        "id":  49120161475,
+        "name":  "CD",
+        "head_sha":  "f7d87e36c3f9cdf96506580ccf4c49801c067a9c",
+        "event":  "workflow_run",
+        "status":  "completed",
+        "conclusion":  "success",
+        "html_url":  "https://github.com/adityahadagalle/Sentiment-mlops/actions/runs/49120161475"
+    },
+    {
+        "id":  49120108140,
+        "name":  "CI",
+        "head_sha":  "f7d87e36c3f9cdf96506580ccf4c49801c067a9c",
+        "event":  "push",
+        "status":  "completed",
+        "conclusion":  "success",
+        "html_url":  "https://github.com/adityahadagalle/Sentiment-mlops/actions/runs/49120108140"
+    },
+    {
+        "id":  49119615778,
+        "name":  "CI",
+        "head_sha":  "8b7c4844e4c352363c515795e3d918ed8918477b",
+        "event":  "push",
+        "status":  "completed",
+        "conclusion":  "success",
+        "html_url":  "https://github.com/adityahadagalle/Sentiment-mlops/actions/runs/49119615778"
+    },
+    {
+        "id":  49115389487,
+        "name":  "CD",
+        "head_sha":  "96311b8e4f65eac1a24be0c14a9dd549ad2e44ac",
+        "event":  "workflow_run",
+        "status":  "completed",
+        "conclusion":  "failure",
+        "html_url":  "https://github.com/adityahadagalle/Sentiment-mlops/actions/runs/49115389487"
+    },
+    {
+        "id":  49114924924,
+        "name":  "CI",
+        "head_sha":  "96311b8e4f65eac1a24be0c14a9dd549ad2e44ac",
+        "event":  "push",
+        "status":  "completed",
+        "conclusion":  "success",
+        "html_url":  "https://github.com/adityahadagalle/Sentiment-mlops/actions/runs/49114924924"
+    }
+]

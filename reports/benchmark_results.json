@@ -6,14 +6,14 @@
   "sentiment_model_version": "v3.0.0",
   "sentiment_model_name": "roberta-base-amazon-sst5-v3",
   "device": "cuda:0",
-  "total_elapsed_sec": 1.427,
-  "throughput_samples_per_sec": 714.54,
-  "avg_ms_per_sample_end_to_end": 1.4,
-  "p50_ms_per_sample_amortized": 1.355,
-  "p95_ms_per_sample_amortized": 1.434,
-  "mean_batch_latency_ms": 44.599,
-  "p50_batch_latency_ms": 43.239,
-  "p95_batch_latency_ms": 45.876,
+  "total_elapsed_sec": 1.579,
+  "throughput_samples_per_sec": 646.04,
+  "avg_ms_per_sample_end_to_end": 1.548,
+  "p50_ms_per_sample_amortized": 1.555,
+  "p95_ms_per_sample_amortized": 1.637,
+  "mean_batch_latency_ms": 49.327,
+  "p50_batch_latency_ms": 49.72,
+  "p95_batch_latency_ms": 52.371,
   "mean_confidence": 0.8723,
   "uncertain_rate": 0.002,
   "predicted_distribution": {
@@ -56,5 +56,5 @@
     },
     "topic_count": 4
   },
-  "mlflow_run_id": "21ba8252cab44e86af091ce06911c6fe"
+  "mlflow_run_id": "eec693e98928436cbf62f81aaac451a1"
 }

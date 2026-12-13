@@ -1,0 +1,314 @@
+{
+  "health": {
+    "status": "healthy",
+    "app_name": "SentimentAI-MLOps",
+    "environment": "development",
+    "engines": {
+      "sentiment": {
+        "status": "active",
+        "model_version": "v3.0.0",
+        "device": "cpu"
+      },
+      "absa": {
+        "status": "active",
+        "model_version": "v2.0.0",
+        "device": "cpu"
+      },
+      "emotion": {
+        "status": "active",
+        "model_version": "v2.1.0-val-calibrated",
+        "device": "cpu"
+      },
+      "topic": {
+        "status": "active",
+        "model_version": "v1.0.0",
+        "device": "cpu"
+      }
+    }
+  },
+  "ready": {
+    "ready": true,
+    "primary_sentiment_ready": true,
+    "engines": {
+      "sentiment": {
+        "status": "active",
+        "model_version": "v3.0.0",
+        "device": "cpu"
+      },
+      "absa": {
+        "status": "active",
+        "model_version": "v2.0.0",
+        "device": "cpu"
+      },
+      "emotion": {
+        "status": "active",
+        "model_version": "v2.1.0-val-calibrated",
+        "device": "cpu"
+      },
+      "topic": {
+        "status": "active",
+        "model_version": "v1.0.0",
+        "device": "cpu"
+      }
+    },
+    "startup_paths": {
+      "sentiment_primary": true,
+      "sentiment_fallback": true,
+      "absa_ate": true,
+      "absa_alsc": true,
+      "emotion": true,
+      "topic": true
+    }
+  },
+  "sentiment_pos": {
+    "request_id": "19b5abbd-9074-4b96-bdeb-e9e9994935d7",
+    "engine_used": "sentiment",
+    "model_version": "v3.0.0",
+    "result": {
+      "sentiment": "POSITIVE",
+      "confidence": 0.9061,
+      "is_uncertain": false,
+      "probabilities": {
+        "NEGATIVE": 0.0486,
+        "NEUTRAL": 0.0453,
+        "POSITIVE": 0.9061
+      }
+    },
+    "latency_ms": 1579.304
+  },
+  "sentiment_neg": {
+    "request_id": "409966a8-507c-4313-ae47-4b1baced02d4",
+    "engine_used": "sentiment",
+    "model_version": "v3.0.0",
+    "result": {
+      "sentiment": "NEGATIVE",
+      "confidence": 0.9076,
+      "is_uncertain": false,
+      "probabilities": {
+        "NEGATIVE": 0.9076,
+        "NEUTRAL": 0.0604,
+        "POSITIVE": 0.032
+      }
+    },
+    "latency_ms": 90.688
+  },
+  "sentiment_neu": {
+    "request_id": "5fc74502-c4d1-4204-914c-18e629cf5495",
+    "engine_used": "sentiment",
+    "model_version": "v3.0.0",
+    "result": {
+      "sentiment": "NEUTRAL",
+      "confidence": 0.8866,
+      "is_uncertain": false,
+      "probabilities": {
+        "NEGATIVE": 0.0606,
+        "NEUTRAL": 0.8866,
+        "POSITIVE": 0.0528
+      }
+    },
+    "latency_ms": 60.277
+  },
+  "sentiment_mixed": {
+    "request_id": "80e7ed15-1c1f-483d-9171-686a8fed66ce",
+    "engine_used": "sentiment",
+    "model_version": "v3.0.0",
+    "result": {
+      "sentiment": "NEUTRAL",
+      "confidence": 0.7084,
+      "is_uncertain": false,
+      "probabilities": {
+        "NEGATIVE": 0.179,
+        "NEUTRAL": 0.7084,
+        "POSITIVE": 0.1126
+      }
+    },
+    "latency_ms": 78.344
+  },
+  "sentiment_empty_status": 422,
+  "absa_laptop": {
+    "request_id": "7b9ca94c-9934-4309-85aa-c9e2e2ee6a00",
+    "engine_used": "absa",
+    "model_version": "v2.0.0",
+    "result": {
+      "aspects": [
+        {
+          "aspect": "keyboard",
+          "sentiment": "POSITIVE",
+          "confidence": 0.9768
+        },
+        {
+          "aspect": "trackpad",
+          "sentiment": "NEGATIVE",
+          "confidence": 0.9862
+        },
+        {
+          "aspect": "battery life",
+          "sentiment": "NEGATIVE",
+          "confidence": 0.9869
+        }
+      ],
+      "aspect_count": 3
+    },
+    "latency_ms": 3710.939
+  },
+  "absa_restaurant": {
+    "request_id": "70015604-84e1-4190-9caf-64ad8e238413",
+    "engine_used": "absa",
+    "model_version": "v2.0.0",
+    "result": {
+      "aspects": [
+        {
+          "aspect": "pasta",
+          "sentiment": "POSITIVE",
+          "confidence": 0.9779
+        },
+        {
+          "aspect": "service",
+          "sentiment": "NEGATIVE",
+          "confidence": 0.9855
+        }
+      ],
+      "aspect_count": 2
+    },
+    "latency_ms": 567.004
+  },
+  "emotion_mixed": {
+    "request_id": "f545ca93-26b1-4268-a0a5-05df123d50f3",
+    "engine_used": "emotion",
+    "model_version": "v2.1.0-val-calibrated",
+    "result": {
+      "top_emotions": [
+        {
+          "emotion": "gratitude",
+          "score": 0.4786
+        },
+        {
+          "emotion": "anger",
+          "score": 0.4669
+        },
+        {
+          "emotion": "annoyance",
+          "score": 0.1788
+        }
+      ],
+      "primary_emotion": "gratitude"
+    },
+    "latency_ms": 2156.245
+  },
+  "topic_batch": {
+    "request_id": "36a1cf54-6ac6-42a3-8c89-fff62839a0c6",
+    "engine_used": "topic",
+    "model_version": "v1.0.0",
+    "count": 7,
+    "result": {
+      "topic_count": 3,
+      "topics": [
+        {
+          "topic_id": 0,
+          "label": "Topic 0: blurry, br, brightness",
+          "document_count": 2,
+          "keywords": [
+            "blurry",
+            "br",
+            "brightness",
+            "dim",
+            "display"
+          ]
+        },
+        {
+          "topic_id": 1,
+          "label": "Topic 1: arrived, box, comment",
+          "document_count": 3,
+          "keywords": [
+            "arrived",
+            "box",
+            "comment",
+            "early",
+            "fast"
+          ]
+        },
+        {
+          "topic_id": 2,
+          "label": "Topic 2: battery, day, great",
+          "document_count": 2,
+          "keywords": [
+            "battery",
+            "day",
+            "great",
+            "lasts",
+            "life"
+          ]
+        }
+      ]
+    },
+    "latency_ms": 606.37
+  },
+  "topic_empty_status": 422,
+  "unified_all": {
+    "request_id": "f962ed3a-beb9-49b5-914f-5f21cf2392e2",
+    "engine_used": "all",
+    "model_version": "v3.0.0",
+    "result": {
+      "sentiment": {
+        "sentiment": "NEGATIVE",
+        "confidence": 0.7334,
+        "is_uncertain": false,
+        "probabilities": {
+          "NEGATIVE": 0.7334,
+          "NEUTRAL": 0.2197,
+          "POSITIVE": 0.0468
+        }
+      },
+      "absa": {
+        "aspects": [
+          {
+            "aspect": "screen",
+            "sentiment": "POSITIVE",
+            "confidence": 0.9759
+          },
+          {
+            "aspect": "battery",
+            "sentiment": "NEGATIVE",
+            "confidence": 0.9705
+          }
+        ],
+        "aspect_count": 2
+      },
+      "emotion": {
+        "top_emotions": [
+          {
+            "emotion": "admiration",
+            "score": 0.965
+          },
+          {
+            "emotion": "approval",
+            "score": 0.0362
+          },
+          {
+            "emotion": "neutral",
+            "score": 0.0133
+          }
+        ],
+        "primary_emotion": "admiration"
+      }
+    },
+    "latency_ms": 657.722
+  },
+  "empty_error_body": {
+    "detail": [
+      {
+        "type": "string_too_short",
+        "loc": [
+          "body",
+          "text"
+        ],
+        "msg": "String should have at least 1 character",
+        "input": "",
+        "ctx": {
+          "min_length": 1
+        }
+      }
+    ]
+  },
+  "no_traceback_in_error": true
+}

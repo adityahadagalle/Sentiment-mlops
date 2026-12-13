@@ -1,0 +1,151 @@
+﻿{
+    "grafana_health":  {
+                           "database":  "ok",
+                           "version":  "11.3.0",
+                           "commit":  "d9455ff7db73b694db7d412e49a68bec767f2b5a"
+                       },
+    "grafana_dashboard_title":  "SentimentAI Enterprise â MLOps Operational Dashboard",
+    "grafana_panels":  [
+                           {
+                               "id":  1,
+                               "title":  "Total Inference Requests",
+                               "type":  "stat"
+                           },
+                           {
+                               "id":  2,
+                               "title":  "Total Inference Errors",
+                               "type":  "stat"
+                           },
+                           {
+                               "id":  3,
+                               "title":  "Process Memory (MB)",
+                               "type":  "stat"
+                           },
+                           {
+                               "id":  4,
+                               "title":  "Process CPU (%)",
+                               "type":  "stat"
+                           },
+                           {
+                               "id":  5,
+                               "title":  "P95 Inference Latency (s)",
+                               "type":  "timeseries"
+                           },
+                           {
+                               "id":  6,
+                               "title":  "Engine Availability (1=Ready, 0=Down)",
+                               "type":  "bargauge"
+                           }
+                       ],
+    "prometheus_requests_series":  [
+                                       {
+                                           "metric":  {
+                                                          "__name__":  "sentiment_requests_total",
+                                                          "endpoint":  "/api/v1/predict",
+                                                          "engine":  "sentiment",
+                                                          "instance":  "backend:8000",
+                                                          "job":  "sentiment-mlops-api",
+                                                          "status":  "200"
+                                                      },
+                                           "value":  [
+                                                         1797171086.248,
+                                                         "4"
+                                                     ]
+                                       },
+                                       {
+                                           "metric":  {
+                                                          "__name__":  "sentiment_requests_total",
+                                                          "endpoint":  "/api/v1/predict",
+                                                          "engine":  "absa",
+                                                          "instance":  "backend:8000",
+                                                          "job":  "sentiment-mlops-api",
+                                                          "status":  "200"
+                                                      },
+                                           "value":  [
+                                                         1797171086.248,
+                                                         "2"
+                                                     ]
+                                       },
+                                       {
+                                           "metric":  {
+                                                          "__name__":  "sentiment_requests_total",
+                                                          "endpoint":  "/api/v1/predict",
+                                                          "engine":  "emotion",
+                                                          "instance":  "backend:8000",
+                                                          "job":  "sentiment-mlops-api",
+                                                          "status":  "200"
+                                                      },
+                                           "value":  [
+                                                         1797171086.248,
+                                                         "1"
+                                                     ]
+                                       },
+                                       {
+                                           "metric":  {
+                                                          "__name__":  "sentiment_requests_total",
+                                                          "endpoint":  "/api/v1/predict/batch",
+                                                          "engine":  "topic",
+                                                          "instance":  "backend:8000",
+                                                          "job":  "sentiment-mlops-api",
+                                                          "status":  "200"
+                                                      },
+                                           "value":  [
+                                                         1797171086.248,
+                                                         "1"
+                                                     ]
+                                       },
+                                       {
+                                           "metric":  {
+                                                          "__name__":  "sentiment_requests_total",
+                                                          "endpoint":  "/api/v1/predict",
+                                                          "engine":  "sentiment",
+                                                          "instance":  "backend:8000",
+                                                          "job":  "sentiment-mlops-api",
+                                                          "status":  "422"
+                                                      },
+                                           "value":  [
+                                                         1797171086.248,
+                                                         "1"
+                                                     ]
+                                       },
+                                       {
+                                           "metric":  {
+                                                          "__name__":  "sentiment_requests_total",
+                                                          "endpoint":  "/api/v1/predict",
+                                                          "engine":  "all",
+                                                          "instance":  "backend:8000",
+                                                          "job":  "sentiment-mlops-api",
+                                                          "status":  "200"
+                                                      },
+                                           "value":  [
+                                                         1797171086.248,
+                                                         "1"
+                                                     ]
+                                       }
+                                   ],
+    "prometheus_targets":  [
+                               {
+                                   "discoveredLabels":  {
+                                                            "__address__":  "backend:8000",
+                                                            "__metrics_path__":  "/metrics",
+                                                            "__scheme__":  "http",
+                                                            "__scrape_interval__":  "15s",
+                                                            "__scrape_timeout__":  "10s",
+                                                            "job":  "sentiment-mlops-api"
+                                                        },
+                                   "labels":  {
+                                                  "instance":  "backend:8000",
+                                                  "job":  "sentiment-mlops-api"
+                                              },
+                                   "scrapePool":  "sentiment-mlops-api",
+                                   "scrapeUrl":  "http://backend:8000/metrics",
+                                   "globalUrl":  "http://backend:8000/metrics",
+                                   "lastError":  "",
+                                   "lastScrape":  "2026-12-13T14:11:24.431027419Z",
+                                   "lastScrapeDuration":  0.009333206,
+                                   "health":  "up",
+                                   "scrapeInterval":  "15s",
+                                   "scrapeTimeout":  "10s"
+                               }
+                           ]
+}

@@ -142,7 +142,10 @@ class ABSAEngine(BaseEngine):
         if ate_dir.exists() and alsc_dir.exists():
             try:
                 meta_path = alsc_dir.parent / "absa_metadata.json"
-                if meta_path.exists():
+                if (alsc_dir.parent / "alsc_v1_backup").exists():
+                    # alsc/ is the upgraded v2.0.0 checkpoint; absa_metadata.json retains legacy v1.0.0 tag
+                    self.model_version = "v2.0.0"
+                elif meta_path.exists():
                     with open(meta_path, "r", encoding="utf-8") as f:
                         self.model_version = str(json.load(f).get("version", self.model_version))
                 self.ate_tok = AutoTokenizer.from_pretrained(ate_dir)
